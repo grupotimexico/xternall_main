@@ -1,0 +1,15 @@
+<svg preserveAspectRatio="xMidYMid slice" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<defs><radialGradient id="g0"><stop offset="0" stop-color="#5F78FC" stop-opacity=".55"/><stop offset="1" stop-color="#5F78FC" stop-opacity="0"/></radialGradient>
+<radialGradient id="g1"><stop offset="0" stop-color="#3B4FD1" stop-opacity=".35"/><stop offset="1" stop-color="#3B4FD1" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2"><stop offset="0" stop-color="#7F93FF" stop-opacity=".25"/><stop offset="1" stop-color="#7F93FF" stop-opacity="0"/></radialGradient>
+<linearGradient id="gx" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7F93FF"/><stop offset=".45" stop-color="#5F78FC"/><stop offset="1" stop-color="#2C3A79"/></linearGradient>
+<pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="rgba(255,255,255,.05)"/></pattern>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".55" stop-color="#fff" stop-opacity="1"/></linearGradient>
+<mask id="m"><rect width="1920" height="1080" fill="url(#fade)"/></mask>
+</defs>
+<rect width="1920" height="1080" fill="#151A3D"/>
+<circle cx="1500" cy="300" r="900" fill="url(#g0)"/>
+<circle cx="200" cy="1100" r="700" fill="url(#g1)"/>
+<circle cx="1900" cy="1050" r="500" fill="url(#g2)"/>
+<rect width="1920" height="1080" fill="url(#dots)" mask="url(#m)"/>
+</svg>

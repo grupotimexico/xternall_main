@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#5f78fc">
+<title>Xternall | Una plataforma, varias soluciones para tus proveedores</title>
+<meta name="description" content="Elige a tus proveedores con respaldo, valida su cumplimiento fiscal y laboral, paga solo facturas validadas ante el SAT y prepárate para la nueva Ley Antilavado.">
+<meta property="og:title" content="Xternall | Una plataforma, varias soluciones para tus proveedores">
+<meta property="og:description" content="Elige a tus proveedores con respaldo, valida su cumplimiento fiscal y laboral, paga solo facturas validadas ante el SAT y prepárate para la nueva Ley Antilavado.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Xternall | Una plataforma, varias soluciones para tus proveedores">
+<meta name="twitter:description" content="Elige a tus proveedores con respaldo, valida su cumplimiento fiscal y laboral, paga solo facturas validadas ante el SAT y prepárate para la nueva Ley Antilavado.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/xternall-ui.css">
+<link rel="stylesheet" href="css/blocks.css">
+<link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+
+<!-- Íconos (estilo lineal, 24px) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-circle" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm.7 5.3 4 4a1 1 0 0 1 0 1.4l-4 4a1 1 0 0 1-1.4-1.4l2.3-2.3H7.5a1 1 0 1 1 0-2h6.1l-2.3-2.3a1 1 0 0 1 1.4-1.4Z"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.94 1.94 0 0 0 3.4 0"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17H3v-5l2-5h14l2 5v5h-2"/><path d="M3 12h18"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/><path d="M9.5 17h5"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-check-circle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-chevron-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7.5 10 4.5 4.5 4.5-4.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M9 14l2 2 4-4"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-dice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8" r="1" fill="currentColor"/><circle cx="16" cy="8" r="1" fill="currentColor"/><circle cx="12" cy="12" r="1" fill="currentColor"/><circle cx="8" cy="16" r="1" fill="currentColor"/><circle cx="16" cy="16" r="1" fill="currentColor"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.87.25-1.46 1.5-1.46h1.55V4.47A20.6 20.6 0 0 0 14.3 4.3c-2.25 0-3.8 1.37-3.8 3.9v2.3H8v3h2.5V21h3Z"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
+    <symbol id="i-file-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></symbol>
+    <symbol id="i-gem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l4 6-10 12L2 9Z"/><path d="M2 9h20M12 21 8 9l2-6M12 21l4-12-2-6"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-layout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.55h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.95c0-1.18-.02-2.7-1.65-2.7-1.65 0-1.9 1.29-1.9 2.62V21h-4V9.75Z"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="currentColor"><path d="M2 6.5A2.5 2.5 0 0 1 4.5 4h15A2.5 2.5 0 0 1 22 6.5v.4l-10 6.1L2 6.9v-.4Z"/><path d="M2 9.2V17.5A2.5 2.5 0 0 0 4.5 20h15a2.5 2.5 0 0 0 2.5-2.5V9.2l-9.5 5.8a1 1 0 0 1-1 0L2 9.2Z"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8Z"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-receipt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v20l3-2 3 2 2-2 2 2 3-2 3 2V2l-3 2-3-2-2 2-2-2-3 2Z"/><path d="M8 8h8M8 12h8M8 16h5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9 4.5 4h15L21 9M3 9v11h18V9M3 9h18M9 20v-6h6v6"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 17V5H2v12h2"/><path d="M14 9h4l4 4v4h-2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M9 17h6"/></symbol>
+    <symbol id="i-user-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m16 11 2 2 4-4"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4M12 17h.01"/></symbol>
+  </defs>
+</svg>
+
+<a class="x-skip" href="#contenido">Ir al contenido</a>
+
+<!-- BLOQUE: header (homologado con el menú de xternall.com) -->
+<header class="x-header" data-header>
+  <div class="x-container x-header__inner">
+    <a class="x-logo" href="#inicio" aria-label="Xternall, inicio">
+      <img src="assets/xternall-logo.svg" alt="Xternall" width="188" height="39">
+    </a>
+    <button class="x-menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal" data-menu-toggle>
+      <svg class="x-menu-btn__open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <svg class="x-menu-btn__close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <nav class="x-nav" id="menu-principal" aria-label="Navegación principal" data-open="false">
+      <ul class="x-nav__list">
+        <li class="x-nav__has-sub">
+          <button class="x-nav__sub-toggle" type="button" aria-expanded="false" aria-controls="sub-soluciones">Soluciones Xternall<span class="x-nav__chev"><svg><use href="#i-chevron"/></svg></span></button>
+          <ul class="x-nav__sub" id="sub-soluciones">
+            <li><a href="https://pld.xternall.com/">PLD Actividades Vulnerables <svg><use href="#i-arrow-circle"/></svg></a></li>
+            <li><a href="https://repse.xternall.com/">REPSE y Cumplimiento <svg><use href="#i-arrow-circle"/></svg></a></li>
+            <li><a href="https://proveedores.xternall.com/">Portal de Proveedores <svg><use href="#i-arrow-circle"/></svg></a></li>
+            <li><a href="https://prevencion.xternall.com/">Prevención Fiscal <svg><use href="#i-arrow-circle"/></svg></a></li>
+            <li><a href="https://licitaciones.xternall.com/">Licitaciones <svg><use href="#i-arrow-circle"/></svg></a></li>
+          </ul>
+        </li>
+        <li><a href="#por-que">¿Por qué elegirnos?</a></li>
+        <li><a href="#preguntas">Preguntas frecuentes</a></li>
+        <li class="x-nav__cta"><a class="x-btn x-btn--primary" href="#demo">Agenda una DEMO</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <!-- BLOQUE: hero (texto + ecosistema de soluciones) -->
+  <section class="x-hero b-hero b-hero--light h-hero" id="inicio">
+    <div class="x-container b-hero__grid">
+      <div class="b-hero__copy">
+        <p class="x-eyebrow">SOLUCIONES XTERNALL</p>
+        <h1 class="x-display h-hero__ask">Una plataforma, varias soluciones.</h1>
+        <p class="x-display h-hero__title">Para <strong>cumplir, comprar y pagar con&nbsp;respaldo.</strong></p>
+        <div class="b-hero__cta">
+          <a class="x-btn x-btn--primary" href="#soluciones">Conoce nuestras soluciones <svg><use href="#i-arrow-down"/></svg></a>
+        </div>
+        <p class="h-hero__proof">+6,000 proveedores verificados por mes · ISO 27001</p>
+      </div>
+      <div class="h-hero__visual">
+      <div class="b-orbit b-orbit--light">
+        <div class="b-orbit__core"><img src="assets/xternall-logo-white.svg" alt="Xternall" width="116" height="24"><span>SOLUCIONES</span></div>
+        <ul class="b-orbit__list">
+          <li class="b-orbit__node"><a href="#s-pld"><span class="b-orbit__bubble"><svg class="b-art" viewBox="0 0 160 110" aria-hidden="true" focusable="false"><ellipse class="a-shadow" cx="80" cy="98" rx="44" ry="5"/>
+<text class="a-word a-word--blue" x="80" y="76" text-anchor="middle" font-size="58">PLD</text>
+<rect class="a-navy" x="56" y="84" width="48" height="4" rx="2"/></svg></span><span class="b-orbit__name">Actividades Vulnerables</span></a></li>
+          <li class="b-orbit__node"><a href="#s-repse"><span class="b-orbit__bubble"><svg class="b-art" viewBox="0 0 160 110" aria-hidden="true" focusable="false"><ellipse class="a-shadow" cx="80" cy="96" rx="44" ry="5"/>
+<text class="a-word a-word--grey" x="80" y="68" text-anchor="middle" font-size="36">REPSE</text></svg></span><span class="b-orbit__name">REPSE y Cumplimiento</span></a></li>
+          <li class="b-orbit__node"><a href="#s-portal"><span class="b-orbit__bubble"><svg class="b-art" viewBox="0 0 160 110" aria-hidden="true" focusable="false"><ellipse class="a-shadow" cx="80" cy="101" rx="50" ry="5"/>
+<path class="a-soft" d="M70 34h22l6 7h30a5 5 0 0 1 5 5v44a5 5 0 0 1-5 5H70a5 5 0 0 1-5-5V39a5 5 0 0 1 5-5z"/>
+<rect class="a-card" x="74" y="46" width="54" height="44" rx="4"/>
+<rect class="a-ice" x="80" y="53" width="30" height="4" rx="2"/>
+<rect class="a-ice" x="80" y="61" width="38" height="3.5" rx="1.75"/>
+<rect class="a-ice" x="80" y="68" width="34" height="3.5" rx="1.75"/>
+<rect class="a-card" x="26" y="16" width="56" height="76" rx="6"/>
+<path class="a-blue" d="M32 16h44a6 6 0 0 1 6 6v14H26V22a6 6 0 0 1 6-6z"/>
+<text class="a-word a-word--white" x="54" y="32" text-anchor="middle" font-size="13">CFDI</text>
+<rect class="a-soft" x="33" y="44" width="30" height="4" rx="2"/>
+<rect class="a-ice" x="33" y="53" width="42" height="3.5" rx="1.75"/>
+<rect class="a-ice" x="33" y="60" width="36" height="3.5" rx="1.75"/>
+<rect class="a-ice" x="33" y="67" width="40" height="3.5" rx="1.75"/>
+<rect class="a-navy" x="33" y="79" width="22" height="5" rx="2.5"/>
+<circle class="a-ok" cx="120" cy="40" r="13"/>
+<path class="a-stroke" d="M114 40l4 4 8-8"/></svg></span><span class="b-orbit__name">Portal de Proveedores</span></a></li>
+          <li class="b-orbit__node"><a href="#s-fiscal"><span class="b-orbit__bubble"><svg class="b-art" viewBox="0 0 160 110" aria-hidden="true" focusable="false"><image href="assets/logo-sat.png" x="38" y="13" width="84" height="84"/></svg></span><span class="b-orbit__name">Prevención Fiscal</span></a></li>
+          <li class="b-orbit__node"><a href="#s-licitaciones"><span class="b-orbit__bubble"><svg class="b-art" viewBox="0 0 160 110" aria-hidden="true" focusable="false"><ellipse class="a-shadow" cx="80" cy="101" rx="52" ry="5"/>
+<rect class="a-card" x="26" y="30" width="34" height="62" rx="6"/>
+<rect class="a-soft" x="32" y="38" width="20" height="4" rx="2"/><rect class="a-ice" x="32" y="48" width="22" height="3" rx="1.5"/><rect class="a-ice" x="32" y="55" width="18" height="3" rx="1.5"/>
+<rect class="a-ice" x="32" y="78" width="22" height="6" rx="3"/><rect class="a-soft" x="32" y="78" width="12" height="6" rx="3"/>
+<rect class="a-card" x="100" y="30" width="34" height="62" rx="6"/>
+<rect class="a-soft" x="106" y="38" width="20" height="4" rx="2"/><rect class="a-ice" x="106" y="48" width="22" height="3" rx="1.5"/><rect class="a-ice" x="106" y="55" width="18" height="3" rx="1.5"/>
+<rect class="a-ice" x="106" y="78" width="22" height="6" rx="3"/><rect class="a-soft" x="106" y="78" width="15" height="6" rx="3"/>
+<rect class="a-blue" x="60" y="18" width="40" height="76" rx="7"/>
+<rect class="a-white" x="67" y="30" width="22" height="4.5" rx="2.25"/>
+<rect class="a-soft" x="67" y="41" width="26" height="3" rx="1.5"/>
+<rect class="a-soft" x="67" y="48" width="20" height="3" rx="1.5"/>
+<rect class="a-soft" x="67" y="55" width="24" height="3" rx="1.5"/>
+<rect class="a-navy" x="67" y="79" width="26" height="7" rx="3.5"/><rect class="a-ok" x="67" y="79" width="22" height="7" rx="3.5"/>
+<circle class="a-ok" cx="98" cy="20" r="10"/>
+<path class="a-stroke" d="M93.5 20l3 3 6-6"/></svg></span><span class="b-orbit__name">Licitaciones</span></a></li>
+          <li class="b-orbit__node b-orbit__node--soon"><a href="#s-onboarding"><span class="b-orbit__bubble"><svg class="b-art" viewBox="0 0 160 110" aria-hidden="true" focusable="false"><ellipse class="a-shadow" cx="78" cy="101" rx="48" ry="5"/>
+<rect class="a-card" x="26" y="24" width="96" height="66" rx="9"/>
+<circle class="a-blue" cx="52" cy="50" r="14"/>
+<circle class="a-white" cx="52" cy="46" r="5"/>
+<path class="a-white" d="M43 58c1.6-4.6 5-7 9-7s7.4 2.4 9 7c-2.4 2-5.5 3-9 3s-6.6-1-9-3z"/>
+<rect class="a-soft" x="74" y="40" width="36" height="5" rx="2.5"/>
+<rect class="a-ice" x="74" y="51" width="28" height="3.5" rx="1.75"/>
+<rect class="a-ice" x="74" y="58" width="32" height="3.5" rx="1.75"/>
+<rect class="a-ice" x="36" y="74" width="76" height="6" rx="3"/>
+<rect class="a-blue" x="36" y="74" width="50" height="6" rx="3"/>
+<circle class="a-ok" cx="122" cy="28" r="12"/>
+<path class="a-stroke" d="M122 22.5v11M116.5 28h11"/></svg></span><span class="b-orbit__name">Onboarding<small>Próximamente</small></span></a></li>
+        </ul>
+      </div>
+      </div>
+      <a class="x-btn x-btn--primary b-scroll-cue b-scroll-cue--btn" href="#soluciones">Conoce nuestras soluciones <svg aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
+    </div>
+  </section>
+
+  <!-- BLOQUE: suites (solución por solución) + pickbar + operación diaria -->
+  <section class="x-section" id="soluciones">
+    <div class="x-container">
+      <div class="x-section-head">
+        <h2 class="x-h2">Cumplimiento regulatorio,<br><span class="x-h-accent">solución por solución.</span></h2>
+        <p class="x-lead">Contamos con diferentes soluciones para los requerimientos de tu negocio: conoce cada una y elige la que necesitas.</p>
+      </div>
+      <ul class="b-suites b-suites--orbit">
+        <li class="b-suite" id="s-pld">
+          <div class="b-suite__art" aria-hidden="true"><svg class="b-art" viewBox="0 0 160 110" aria-hidden="true" focusable="false"><ellipse class="a-shadow" cx="80" cy="98" rx="44" ry="5"/>
+<text class="a-word a-word--blue" x="80" y="76" text-anchor="middle" font-size="58">PLD</text>
+<rect class="a-navy" x="56" y="84" width="48" height="4" rx="2"/></svg></div>
+          <div class="b-suite__body">
+            <p class="b-suite__kicker">Prevención de lavado de dinero</p>
+            <h3 class="x-title-card">PLD Actividades Vulnerables</h3>
+            <p class="b-suite__short">Identifica a tus clientes y detecta operaciones de riesgo.</p>
+            <p class="b-suite__desc">Identifica a tus clientes, detecta operaciones de riesgo y conserva la evidencia que necesitas ante una revisión de la autoridad.</p>
+            <ul class="b-suite__list"><li>Enfoque Basado en Riesgos (EBR)</li><li>Conocimiento del cliente (KYC)</li><li>Generación de avisos e informes al SAT</li></ul>
+            <a class="x-link b-suite__link" href="https://pld.xternall.com/">Conoce más de PLD Actividades Vulnerables <svg><use href="#i-arrow"/></svg></a>
+          </div>
+          <svg class="b-suite__go" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </li>
+        <li class="b-suite" id="s-repse">
+          <div class="b-suite__art" aria-hidden="true"><svg class="b-art" viewBox="0 0 160 110" aria-hidden="true" focusable="false"><ellipse class="a-shadow" cx="80" cy="96" rx="44" ry="5"/>
+<text class="a-word a-word--grey" x="80" y="68" text-anchor="middle" font-size="36">REPSE</text></svg></div>
+          <div class="b-suite__body">
+            <p class="b-suite__kicker">Servicios especializados</p>
+            <h3 class="x-title-card">REPSE y Cumplimiento</h3>
+            <p class="b-suite__short">Monitorea el cumplimiento de tus prestadores con SAT, REPSE, IMSS e INFONAVIT.</p>
+            <p class="b-suite__desc">Monitorea y garantiza el cumplimiento de tus prestadores de servicio con el SAT, REPSE, IMSS e INFONAVIT.</p>
+            <ul class="b-suite__list"><li>Validación automática de documentos</li><li>Monitoreo y alertas de riesgos</li><li>Repositorio histórico de evidencia</li></ul>
+            <a class="x-link b-suite__link" href="https://repse.xternall.com/">Conoce más de REPSE y Cumplimiento <svg><use href="#i-arrow"/></svg></a>
+          </div>
+          <svg class="b-suite__go" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </li>
+        <li class="b-suite" id="s-portal">
+          <div class="b-suite__art" aria-hidden="true"><svg class="b-art" viewBox="0 0 160 110" aria-hidden="true" focusable="false"><ellipse class="a-shadow" cx="80" cy="101" rx="50" ry="5"/>
+<path class="a-soft" d="M70 34h22l6 7h30a5 5 0 0 1 5 5v44a5 5 0 0 1-5 5H70a5 5 0 0 1-5-5V39a5 5 0 0 1 5-5z"/>
+<rect class="a-card" x="74" y="46" width="54" height="44" rx="4"/>
+<rect class="a-ice" x="80" y="53" width="30" height="4" rx="2"/>
+<rect class="a-ice" x="80" y="61" width="38" height="3.5" rx="1.75"/>
+<rect class="a-ice" x="80" y="68" width="34" height="3.5" rx="1.75"/>
+<rect class="a-card" x="26" y="16" width="56" height="76" rx="6"/>
+<path class="a-blue" d="M32 16h44a6 6 0 0 1 6 6v14H26V22a6 6 0 0 1 6-6z"/>
+<text class="a-word a-word--white" x="54" y="32" text-anchor="middle" font-size="13">CFDI</text>
+<rect class="a-soft" x="33" y="44" width="30" height="4" rx="2"/>
+<rect class="a-ice" x="33" y="53" width="42" height="3.5" rx="1.75"/>
+<rect class="a-ice" x="33" y="60" width="36" height="3.5" rx="1.75"/>
+<rect class="a-ice" x="33" y="67" width="40" height="3.5" rx="1.75"/>
+<rect class="a-navy" x="33" y="79" width="22" height="5" rx="2.5"/>
+<circle class="a-ok" cx="120" cy="40" r="13"/>
+<path class="a-stroke" d="M114 40l4 4 8-8"/></svg></div>
+          <div class="b-suite__body">
+            <p class="b-suite__kicker">Para equipos de compras</p>
+            <h3 class="x-title-card">Portal de Proveedores</h3>
+            <p class="b-suite__short">De la orden de compra al complemento de pago, sin correos sueltos.</p>
+            <p class="b-suite__desc">De la orden de compra al complemento de pago, sin correos sueltos ni archivos perdidos.</p>
+            <ul class="b-suite__list"><li>Facturas validadas</li><li>Excepciones señaladas</li><li>Pagos visibles</li></ul>
+            <a class="x-link b-suite__link" href="https://proveedores.xternall.com/">Conoce más de Portal de Proveedores <svg><use href="#i-arrow"/></svg></a>
+          </div>
+          <svg class="b-suite__go" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </li>
+        <li class="b-suite" id="s-fiscal">
+          <div class="b-suite__art" aria-hidden="true"><svg class="b-art" viewBox="0 0 160 110" aria-hidden="true" focusable="false"><image href="assets/logo-sat.png" x="38" y="13" width="84" height="84"/></svg></div>
+          <div class="b-suite__body">
+            <p class="b-suite__kicker">Proveedores con alto riesgo fiscal</p>
+            <h3 class="x-title-card">Prevención Fiscal</h3>
+            <p class="b-suite__short">Identifica proveedores de alto riesgo fiscal antes de que impacten tu empresa.</p>
+            <p class="b-suite__desc">Identifica proveedores de alto riesgo fiscal antes de que impacten tu empresa.</p>
+            <ul class="b-suite__list"><li>Identificación temprana de proveedores riesgosos</li><li>Evaluaciones en minutos, no semanas</li><li>Soporte documental para auditorías</li></ul>
+            <a class="x-link b-suite__link" href="https://prevencion.xternall.com/">Conoce más de Prevención Fiscal <svg><use href="#i-arrow"/></svg></a>
+          </div>
+          <svg class="b-suite__go" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </li>
+        <li class="b-suite" id="s-licitaciones">
+          <div class="b-suite__art" aria-hidden="true"><svg class="b-art" viewBox="0 0 160 110" aria-hidden="true" focusable="false"><ellipse class="a-shadow" cx="80" cy="101" rx="52" ry="5"/>
+<rect class="a-card" x="26" y="30" width="34" height="62" rx="6"/>
+<rect class="a-soft" x="32" y="38" width="20" height="4" rx="2"/><rect class="a-ice" x="32" y="48" width="22" height="3" rx="1.5"/><rect class="a-ice" x="32" y="55" width="18" height="3" rx="1.5"/>
+<rect class="a-ice" x="32" y="78" width="22" height="6" rx="3"/><rect class="a-soft" x="32" y="78" width="12" height="6" rx="3"/>
+<rect class="a-card" x="100" y="30" width="34" height="62" rx="6"/>
+<rect class="a-soft" x="106" y="38" width="20" height="4" rx="2"/><rect class="a-ice" x="106" y="48" width="22" height="3" rx="1.5"/><rect class="a-ice" x="106" y="55" width="18" height="3" rx="1.5"/>
+<rect class="a-ice" x="106" y="78" width="22" height="6" rx="3"/><rect class="a-soft" x="106" y="78" width="15" height="6" rx="3"/>
+<rect class="a-blue" x="60" y="18" width="40" height="76" rx="7"/>
+<rect class="a-white" x="67" y="30" width="22" height="4.5" rx="2.25"/>
+<rect class="a-soft" x="67" y="41" width="26" height="3" rx="1.5"/>
+<rect class="a-soft" x="67" y="48" width="20" height="3" rx="1.5"/>
+<rect class="a-soft" x="67" y="55" width="24" height="3" rx="1.5"/>
+<rect class="a-navy" x="67" y="79" width="26" height="7" rx="3.5"/><rect class="a-ok" x="67" y="79" width="22" height="7" rx="3.5"/>
+<circle class="a-ok" cx="98" cy="20" r="10"/>
+<path class="a-stroke" d="M93.5 20l3 3 6-6"/></svg></div>
+          <div class="b-suite__body">
+            <p class="b-suite__kicker">Para profesionales de compras</p>
+            <h3 class="x-title-card">Licitaciones</h3>
+            <p class="b-suite__short">Reúne propuestas y compara condiciones en un solo lugar.</p>
+            <p class="b-suite__desc">Reúne propuestas, compara condiciones y revisa los pendientes del proveedor en un solo lugar.</p>
+            <ul class="b-suite__list"><li>Propuestas comparables</li><li>Pendientes visibles</li><li>Decisiones documentadas</li></ul>
+            <a class="x-link b-suite__link" href="https://licitaciones.xternall.com/">Conoce más de Licitaciones <svg><use href="#i-arrow"/></svg></a>
+          </div>
+          <svg class="b-suite__go" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </li>
+        <li class="b-suite b-suite--soon" id="s-onboarding">
+          <div class="b-suite__art" aria-hidden="true"><svg class="b-art" viewBox="0 0 160 110" aria-hidden="true" focusable="false"><ellipse class="a-shadow" cx="78" cy="101" rx="48" ry="5"/>
+<rect class="a-card" x="26" y="24" width="96" height="66" rx="9"/>
+<circle class="a-blue" cx="52" cy="50" r="14"/>
+<circle class="a-white" cx="52" cy="46" r="5"/>
+<path class="a-white" d="M43 58c1.6-4.6 5-7 9-7s7.4 2.4 9 7c-2.4 2-5.5 3-9 3s-6.6-1-9-3z"/>
+<rect class="a-soft" x="74" y="40" width="36" height="5" rx="2.5"/>
+<rect class="a-ice" x="74" y="51" width="28" height="3.5" rx="1.75"/>
+<rect class="a-ice" x="74" y="58" width="32" height="3.5" rx="1.75"/>
+<rect class="a-ice" x="36" y="74" width="76" height="6" rx="3"/>
+<rect class="a-blue" x="36" y="74" width="50" height="6" rx="3"/>
+<circle class="a-ok" cx="122" cy="28" r="12"/>
+<path class="a-stroke" d="M122 22.5v11M116.5 28h11"/></svg></div>
+          <div class="b-suite__body">
+            <h3 class="x-title-card">Onboarding</h3>
+          </div>
+          <span class="x-badge x-badge--plain">Próximamente</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- BLOQUE: figures--bare + pillars + cta-line (respaldo) -->
+  <section class="x-section x-section--dark b-bg-dots-dark x-section--curved h-why" id="por-que">
+    <div class="x-container x-on-dark">
+      <div class="x-split-head">
+        <div>
+          <p class="x-eyebrow">SOBRE XTERNALL</p>
+          <h2 class="x-h2">¿Por qué<br><span class="x-h-accent">elegirnos?</span></h2>
+        </div>
+        <p>Xternall es una plataforma especializada en gestión y validación de proveedores, utilizada por empresas mexicanas para reducir riesgos fiscales, legales y operativos.</p>
+      </div>
+      <ul class="b-figures b-figures--dark b-figures--bare" data-countup-group>
+        <li><strong data-countup="6000" data-prefix="+">+6,000</strong><span>proveedores verificados por mes</span></li>
+        <li><strong data-countup="1000000" data-prefix="+" data-final="+1 millón">+1 millón</strong><span>documentos verificados anualmente</span></li>
+        <li><strong data-countup="25" data-prefix="+" data-suffix=" años">+25 años</strong><span>ayudando a empresas a transformar su gestión</span></li>
+        <li class="b-figures__seal"><strong>ISO 27001</strong><span>controles de seguridad de la norma</span></li>
+      </ul>
+      <ul class="b-pillars">
+        <li class="b-pillar"><span class="b-pillar__mark" aria-hidden="true">Confianza</span><span class="b-pillar__icon"><svg><use href="#i-shield"/></svg></span><h3>Confianza y seguridad</h3><p>Protegemos tus datos y cuidamos la transparencia en cada interacción.</p></li>
+        <li class="b-pillar"><span class="b-pillar__mark" aria-hidden="true">Experiencia</span><span class="b-pillar__icon"><svg><use href="#i-chart"/></svg></span><h3>Experiencia comprobada</h3><p>Más de 25 años ayudando a empresas a transformar su gestión con soluciones efectivas.</p></li>
+        <li class="b-pillar"><span class="b-pillar__mark" aria-hidden="true">Innovación</span><span class="b-pillar__icon"><svg><use href="#i-gem"/></svg></span><h3>Innovación constante</h3><p>Adaptamos nuestras herramientas a los retos de tu empresa.</p></li>
+      </ul>
+      <div class="b-cta-line">
+        <p>Solicita una demostración personalizada.</p>
+        <a class="x-btn x-btn--white" href="#demo">Agenda una DEMO</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOQUE: press (medios) -->
+  <section class="x-section h-press" aria-labelledby="medios-t">
+    <div class="x-container">
+      <h3 class="x-h4 h-press__title" id="medios-t">Xternall en los medios</h3>
+      <div class="b-press">
+        <article class="x-card b-card-orbit b-press__card"><div class="b-press__src"><img src="assets/medios/idc-online.png" alt="" width="56" height="56" loading="lazy"><div><strong>idc Online</strong><small>Portal online de IDC Asesor Fiscal, Jurídico y Laboral</small></div></div><blockquote>Gracias a su sistema de monitoreo constante y validación automática de la documentación, Xternall.com asegura que cada proveedor cumpla con las normativas vigentes…</blockquote><a class="x-link" href="https://idconline.mx/laboral/2024/10/29/conoce-la-importancia-de-revisar-a-tus-proveedores-ante-el-el-repse" target="_blank" rel="noopener">Leer nota <svg class="x-ico"><use href="#i-arrow-up-right"/></svg></a></article>
+        <article class="x-card b-card-orbit b-press__card"><div class="b-press__src"><img src="assets/medios/forbes.jpg" alt="" width="56" height="56" loading="lazy"><div><strong>Forbes México</strong><small>Revista especializada en negocios y finanzas</small></div></div><blockquote>Con la nueva Reforma de Subcontratación Laboral, las empresas se convierten en responsables solidarios de sus proveedores; Xternall es la plataforma que ofrece facilitar y asegurar estas relaciones…</blockquote><a class="x-link" href="https://www.forbes.com.mx/ad-xternall-la-plataforma-de-gestion-de-servicios-especializados/" target="_blank" rel="noopener">Leer nota <svg class="x-ico"><use href="#i-arrow-up-right"/></svg></a></article>
+        <article class="x-card b-card-orbit b-press__card"><div class="b-press__src"><img src="assets/medios/carlos-mota.jpg" alt="" width="56" height="56" loading="lazy"><div><strong>Carlos Mota</strong><small>Periodista de negocios, economía y finanzas.</small></div></div><blockquote>Xternall es la solución al víacrucis de estar verificando a los proveedores…</blockquote><a class="x-link" href="https://www.tiktok.com/@soycarlosmota/video/7155556098949303557?_r=1&amp;_t=8WaZ4oIwHPZ" target="_blank" rel="noopener">Leer nota <svg class="x-ico"><use href="#i-arrow-up-right"/></svg></a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="h-logos-wrap" aria-label="Clientes">
+      <div class="x-overlap b-logos h-logos">
+        <span>Empresas que confían en nosotros:</span>
+        <div class="b-logos__viewport">
+          <div class="b-logos__track">
+            <ul class="b-logos__list" aria-label="Logos de clientes">
+              <li><img src="assets/logos/michellin.webp" alt="" width="81" height="44"></li>
+              <li><img src="assets/logos/levis.webp" alt="" width="108" height="44"></li>
+              <li><img src="assets/logos/hym.webp" alt="" width="67" height="44"></li>
+              <li><img src="assets/logos/moctezuma.webp" alt="" width="254" height="44"></li>
+              <li><img src="assets/logos/eleven.webp" alt="" width="46" height="44"></li>
+              <li><img src="assets/logos/cinsa.webp" alt="" width="104" height="44"></li>
+              <li><img src="assets/logos/banbajio.webp" alt="" width="206" height="44"></li>
+              <li><img src="assets/logos/bachoco.webp" alt="" width="146" height="44"></li>
+              <li><img src="assets/logos/autozone.webp" alt="" width="176" height="44"></li>
+              <li><img src="assets/logos/arauco.webp" alt="" width="275" height="44"></li>
+              <li><img src="assets/logos/asoforo.webp" alt="" width="206" height="44"></li>
+              <li><img src="assets/logos/astrum.webp" alt="" width="161" height="44"></li>
+              <li><img src="assets/logos/atos.webp" alt="" width="134" height="44"></li>
+              <li><img src="assets/logos/bafar.webp" alt="" width="67" height="44"></li>
+              <li><img src="assets/logos/baramin.webp" alt="" width="113" height="44"></li>
+              <li><img src="assets/logos/calidra.webp" alt="" width="103" height="44"></li>
+              <li><img src="assets/logos/cie.webp" alt="" width="102" height="44"></li>
+              <li><img src="assets/logos/ciee.webp" alt="" width="90" height="44"></li>
+              <li><img src="assets/logos/citrofut.webp" alt="" width="189" height="44"></li>
+              <li><img src="assets/logos/costa.webp" alt="" width="63" height="44"></li>
+              <li><img src="assets/logos/cpa.webp" alt="" width="44" height="44"></li>
+              <li><img src="assets/logos/daltile.webp" alt="" width="36" height="44"></li>
+              <li><img src="assets/logos/davivir.webp" alt="" width="142" height="44"></li>
+              <li><img src="assets/logos/dollar.webp" alt="" width="92" height="44"></li>
+              <li><img src="assets/logos/ellucian.webp" alt="" width="210" height="44"></li>
+              <li><img src="assets/logos/essilor.webp" alt="" width="44" height="44"></li>
+              <li><img src="assets/logos/fibra.webp" alt="" width="97" height="44"></li>
+              <li><img src="assets/logos/firmenich.webp" alt="" width="165" height="44"></li>
+              <li><img src="assets/logos/gaya.webp" alt="" width="153" height="44"></li>
+              <li><img src="assets/logos/gdi.webp" alt="" width="194" height="44"></li>
+              <li><img src="assets/logos/gicsa.webp" alt="" width="60" height="44"></li>
+              <li><img src="assets/logos/grupomex.webp" alt="" width="232" height="44"></li>
+              <li><img src="assets/logos/henco.webp" alt="" width="183" height="44"></li>
+              <li><img src="assets/logos/ilusion.webp" alt="" width="145" height="44"></li>
+              <li><img src="assets/logos/intuitive.webp" alt="" width="111" height="44"></li>
+              <li><img src="assets/logos/kenw.webp" alt="" width="228" height="44"></li>
+              <li><img src="assets/logos/laloma.webp" alt="" width="136" height="44"></li>
+              <li><img src="assets/logos/le.webp" alt="" width="115" height="44"></li>
+              <li><img src="assets/logos/leadec.webp" alt="" width="174" height="44"></li>
+              <li><img src="assets/logos/linde.webp" alt="" width="88" height="44"></li>
+              <li><img src="assets/logos/liomon.webp" alt="" width="99" height="44"></li>
+              <li><img src="assets/logos/metalsa.webp" alt="" width="165" height="44"></li>
+              <li><img src="assets/logos/mina.webp" alt="" width="88" height="44"></li>
+              <li><img src="assets/logos/moth.webp" alt="" width="194" height="44"></li>
+              <li><img src="assets/logos/ocesa.webp" alt="" width="114" height="44"></li>
+              <li><img src="assets/logos/paccar.webp" alt="" width="210" height="44"></li>
+              <li><img src="assets/logos/panamerica.webp" alt="" width="216" height="44"></li>
+              <li><img src="assets/logos/penacolorado.webp" alt="" width="120" height="44"></li>
+              <li><img src="assets/logos/proeza.webp" alt="" width="140" height="44"></li>
+              <li><img src="assets/logos/quifa.webp" alt="" width="133" height="44"></li>
+              <li><img src="assets/logos/rica.webp" alt="" width="138" height="44"></li>
+              <li><img src="assets/logos/sig.webp" alt="" width="68" height="44"></li>
+              <li><img src="assets/logos/solvai.webp" alt="" width="44" height="44"></li>
+              <li><img src="assets/logos/taylor.webp" alt="" width="77" height="44"></li>
+              <li><img src="assets/logos/technimar.webp" alt="" width="426" height="44"></li>
+              <li><img src="assets/logos/theautin.webp" alt="" width="78" height="44"></li>
+              <li><img src="assets/logos/trane.webp" alt="" width="34" height="44"></li>
+              <li><img src="assets/logos/tubacero.webp" alt="" width="52" height="44"></li>
+              <li><img src="assets/logos/twin.webp" alt="" width="84" height="44"></li>
+              <li><img src="assets/logos/tyasa.webp" alt="" width="183" height="44"></li>
+              <li><img src="assets/logos/westrock.webp" alt="" width="203" height="44"></li>
+            </ul>
+            <ul class="b-logos__list" aria-hidden="true">
+              <li><img src="assets/logos/michellin.webp" alt="" width="81" height="44"></li>
+              <li><img src="assets/logos/levis.webp" alt="" width="108" height="44"></li>
+              <li><img src="assets/logos/hym.webp" alt="" width="67" height="44"></li>
+              <li><img src="assets/logos/moctezuma.webp" alt="" width="254" height="44"></li>
+              <li><img src="assets/logos/eleven.webp" alt="" width="46" height="44"></li>
+              <li><img src="assets/logos/cinsa.webp" alt="" width="104" height="44"></li>
+              <li><img src="assets/logos/banbajio.webp" alt="" width="206" height="44"></li>
+              <li><img src="assets/logos/bachoco.webp" alt="" width="146" height="44"></li>
+              <li><img src="assets/logos/autozone.webp" alt="" width="176" height="44"></li>
+              <li><img src="assets/logos/arauco.webp" alt="" width="275" height="44"></li>
+              <li><img src="assets/logos/asoforo.webp" alt="" width="206" height="44"></li>
+              <li><img src="assets/logos/astrum.webp" alt="" width="161" height="44"></li>
+              <li><img src="assets/logos/atos.webp" alt="" width="134" height="44"></li>
+              <li><img src="assets/logos/bafar.webp" alt="" width="67" height="44"></li>
+              <li><img src="assets/logos/baramin.webp" alt="" width="113" height="44"></li>
+              <li><img src="assets/logos/calidra.webp" alt="" width="103" height="44"></li>
+              <li><img src="assets/logos/cie.webp" alt="" width="102" height="44"></li>
+              <li><img src="assets/logos/ciee.webp" alt="" width="90" height="44"></li>
+              <li><img src="assets/logos/citrofut.webp" alt="" width="189" height="44"></li>
+              <li><img src="assets/logos/costa.webp" alt="" width="63" height="44"></li>
+              <li><img src="assets/logos/cpa.webp" alt="" width="44" height="44"></li>
+              <li><img src="assets/logos/daltile.webp" alt="" width="36" height="44"></li>
+              <li><img src="assets/logos/davivir.webp" alt="" width="142" height="44"></li>
+              <li><img src="assets/logos/dollar.webp" alt="" width="92" height="44"></li>
+              <li><img src="assets/logos/ellucian.webp" alt="" width="210" height="44"></li>
+              <li><img src="assets/logos/essilor.webp" alt="" width="44" height="44"></li>
+              <li><img src="assets/logos/fibra.webp" alt="" width="97" height="44"></li>
+              <li><img src="assets/logos/firmenich.webp" alt="" width="165" height="44"></li>
+              <li><img src="assets/logos/gaya.webp" alt="" width="153" height="44"></li>
+              <li><img src="assets/logos/gdi.webp" alt="" width="194" height="44"></li>
+              <li><img src="assets/logos/gicsa.webp" alt="" width="60" height="44"></li>
+              <li><img src="assets/logos/grupomex.webp" alt="" width="232" height="44"></li>
+              <li><img src="assets/logos/henco.webp" alt="" width="183" height="44"></li>
+              <li><img src="assets/logos/ilusion.webp" alt="" width="145" height="44"></li>
+              <li><img src="assets/logos/intuitive.webp" alt="" width="111" height="44"></li>
+              <li><img src="assets/logos/kenw.webp" alt="" width="228" height="44"></li>
+              <li><img src="assets/logos/laloma.webp" alt="" width="136" height="44"></li>
+              <li><img src="assets/logos/le.webp" alt="" width="115" height="44"></li>
+              <li><img src="assets/logos/leadec.webp" alt="" width="174" height="44"></li>
+              <li><img src="assets/logos/linde.webp" alt="" width="88" height="44"></li>
+              <li><img src="assets/logos/liomon.webp" alt="" width="99" height="44"></li>
+              <li><img src="assets/logos/metalsa.webp" alt="" width="165" height="44"></li>
+              <li><img src="assets/logos/mina.webp" alt="" width="88" height="44"></li>
+              <li><img src="assets/logos/moth.webp" alt="" width="194" height="44"></li>
+              <li><img src="assets/logos/ocesa.webp" alt="" width="114" height="44"></li>
+              <li><img src="assets/logos/paccar.webp" alt="" width="210" height="44"></li>
+              <li><img src="assets/logos/panamerica.webp" alt="" width="216" height="44"></li>
+              <li><img src="assets/logos/penacolorado.webp" alt="" width="120" height="44"></li>
+              <li><img src="assets/logos/proeza.webp" alt="" width="140" height="44"></li>
+              <li><img src="assets/logos/quifa.webp" alt="" width="133" height="44"></li>
+              <li><img src="assets/logos/rica.webp" alt="" width="138" height="44"></li>
+              <li><img src="assets/logos/sig.webp" alt="" width="68" height="44"></li>
+              <li><img src="assets/logos/solvai.webp" alt="" width="44" height="44"></li>
+              <li><img src="assets/logos/taylor.webp" alt="" width="77" height="44"></li>
+              <li><img src="assets/logos/technimar.webp" alt="" width="426" height="44"></li>
+              <li><img src="assets/logos/theautin.webp" alt="" width="78" height="44"></li>
+              <li><img src="assets/logos/trane.webp" alt="" width="34" height="44"></li>
+              <li><img src="assets/logos/tubacero.webp" alt="" width="52" height="44"></li>
+              <li><img src="assets/logos/twin.webp" alt="" width="84" height="44"></li>
+              <li><img src="assets/logos/tyasa.webp" alt="" width="183" height="44"></li>
+              <li><img src="assets/logos/westrock.webp" alt="" width="203" height="44"></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+  </section>
+
+  <!-- BLOQUE: steps (implementación) -->
+  <section class="x-section x-section--grid x-section--curved" id="implementacion">
+    <div class="x-container">
+      <div class="x-split-head">
+        <div>
+          <p class="x-eyebrow">IMPLEMENTACIÓN</p>
+          <h2 class="x-h2">¿Ya tienes un ERP<br><span class="x-h-accent">o tus propios procesos?</span></h2>
+        </div>
+        <p>Empezamos por revisar cómo trabajas hoy.</p>
+      </div>
+      <div class="b-steps">
+        <article class="x-card b-card-orbit b-step"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-layout"/></svg></span></div><h3 class="x-title-card">Integración</h3><p>REPSE y Cumplimiento y Portal de Proveedores se conectan con SAP, Oracle, Microsoft Dynamics, NetSuite y otros sistemas por APIs, web services o carga de archivos.</p></article>
+        <article class="x-card b-card-orbit b-step"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-users"/></svg></span></div><h3 class="x-title-card">Acompañamiento</h3><p>Nuestro equipo de implementación está disponible para apoyarte una vez que hayas contratado el servicio, y una mesa de ayuda atiende a tus proveedores sin costo adicional.</p></article>
+        <article class="x-card b-card-orbit b-step"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-shield"/></svg></span></div><h3 class="x-title-card">Seguridad</h3><p>Certificados con ISO 27001, con controles de desarrollo seguro, pruebas SAST y DAST, y una plataforma cloud de fácil acceso para tus proveedores y tus usuarios internos.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOQUE: faq -->
+  <section class="x-section x-section--soft x-section--curved" id="preguntas">
+    <div class="x-container b-faq">
+      <div class="b-faq__intro">
+        <p class="x-eyebrow">PREGUNTAS FRECUENTES</p>
+        <h2 class="x-h2">Resolvamos<br><span class="x-h-accent">tus dudas.</span></h2>
+        <p>Cada solución tiene sus propias preguntas en su página.</p>
+        <a class="x-btn x-btn--outline" href="#soluciones">Conoce nuestras soluciones <svg><use href="#i-arrow-up-right"/></svg></a>
+      </div>
+      <div class="x-faq b-faq-orbit">
+        <details><summary>¿Qué es Xternall?</summary><div class="x-faq__body">Xternall es una plataforma especializada en gestión y validación de proveedores, utilizada por empresas mexicanas para reducir riesgos fiscales, legales y operativos.</div></details>
+        <details><summary>¿Xternall es seguro para almacenar información?</summary><div class="x-faq__body">Estamos certificados con ISO 27001 y contamos con controles de desarrollo seguro, pruebas SAST y DAST.</div></details>
+        <details><summary>¿Se integra con mi ERP?</summary><div class="x-faq__body">REPSE y Cumplimiento y Portal de Proveedores se integran con SAP, Oracle, Microsoft Dynamics, NetSuite y otros sistemas por APIs, web services o carga de archivos. Licitaciones aún no tiene una integración con ERP conectada; en la demo definimos qué información y conexiones requiere tu operación.</div></details>
+        <details><summary>¿Cuentan con soporte para los proveedores?</summary><div class="x-faq__body">Sí, contamos con una mesa de ayuda lista para atender cualquier duda de los proveedores para la carga de sus archivos de cumplimiento, sin costo adicional.</div></details>
+        <details><summary>¿Cuánto dura la implementación?</summary><div class="x-faq__body">Depende de la solución. En REPSE y Cumplimiento, aproximadamente 3 semanas. En Portal de Proveedores, en general 3 meses, con el acompañamiento de nuestro equipo de consultores.</div></details>
+        <details><summary>¿Tiene costo la implementación?</summary><div class="x-faq__body">En REPSE y Cumplimiento no hay costo extra por implementación. En Xternall PLD depende del alcance: migrar expedientes históricos o conectar otros sistemas puede requerir trabajo adicional.</div></details>
+        <details><summary>¿Cuánto cuesta?</summary><div class="x-faq__body">Portal de Proveedores se contrata por suscripción y el monto depende del número de proveedores que acceden a la plataforma. En Xternall PLD, la cotización considera las razones sociales, el volumen de operaciones y los módulos elegidos. En la demo revisamos tu caso.</div></details>
+        <details><summary>¿Tienen asistencia para la configuración de Xternall?</summary><div class="x-faq__body">Sí, nuestro equipo de implementación está disponible para apoyarte una vez que hayas contratado el servicio.</div></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOQUE: cierre (autodiagnóstico + formulario) -->
+  <section class="x-section b-bg-waves x-section--curved h-contact" id="contacto">
+    <div class="x-container h-contact__grid">
+      <div class="x-on-dark h-contact__copy">
+        <p class="x-eyebrow">HABLEMOS DE TU EMPRESA</p>
+        <h2 class="x-h2">Conecta con el futuro del relacionamiento empresarial.</h2>
+        <p class="x-lead">Haz que la relación con tus proveedores sea un motor de crecimiento para tu empresa.</p>
+        <ul class="h-contact__list">
+          <li><svg class="x-ico"><use href="#i-mail"/></svg><a href="mailto:ventas@xternall.com">ventas@xternall.com</a></li>
+          <li><svg class="x-ico"><use href="#i-phone"/></svg><a href="tel:8185263220">81 8526 3220</a></li>
+        </ul>
+      </div>
+
+      <div class="b-demo" id="demo">
+        <p class="x-eyebrow">TU SOLUCIÓN XTERNALL EMPIEZA AQUÍ</p>
+        <h2 class="x-h4">Conoce cómo funciona.</h2>
+        <p class="b-demo__intro">Elige las soluciones de tu interés y te mostramos cómo funcionan en una demo.</p>
+        <!-- Envío a Sofía (CRM + aviso por correo): la configuración está en js/blocks.js → "CONFIGURACIÓN" -->
+        <form class="b-demo__form" data-demo-form novalidate
+              data-busy="Registrando solicitud…"
+              data-error="No se pudo registrar. Intenta nuevamente."
+              data-error-network="No pudimos conectar. Intenta nuevamente.">
+          <div class="x-field"><label class="x-label" for="demo-name">Nombre</label><input class="x-input" id="demo-name" name="name" placeholder="Tu nombre y apellido" autocomplete="name" minlength="2" maxlength="100" required></div>
+          <div class="x-field"><label class="x-label" for="demo-email">Correo corporativo</label><input class="x-input" id="demo-email" name="email" type="email" placeholder="nombre@empresa.com" autocomplete="email" maxlength="150" required></div>
+          <div class="x-field"><label class="x-label" for="demo-company">Empresa</label><input class="x-input" id="demo-company" name="company" placeholder="Nombre de tu empresa" autocomplete="organization" minlength="2" maxlength="150" required></div>
+          <fieldset class="b-demo__choices" data-choices data-msg="Elige al menos una solución.">
+            <legend class="x-label">¿Cuál es la solución de tu interés?</legend>
+            <label class="b-choice"><input type="checkbox" name="solutions" value="PLD Actividades Vulnerables"> PLD Actividades Vulnerables</label>
+            <label class="b-choice"><input type="checkbox" name="solutions" value="REPSE y Cumplimiento"> REPSE y Cumplimiento</label>
+            <label class="b-choice"><input type="checkbox" name="solutions" value="Portal de Proveedores"> Portal de Proveedores</label>
+            <label class="b-choice"><input type="checkbox" name="solutions" value="Prevención Fiscal"> Prevención Fiscal</label>
+            <label class="b-choice"><input type="checkbox" name="solutions" value="Licitaciones"> Licitaciones</label>
+            <label class="b-choice"><input type="checkbox" name="solutions" value="Onboarding"> Onboarding</label>
+          </fieldset>
+          <div class="b-demo__honeypot" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <label class="x-check"><input type="checkbox" name="consent" id="demo-consent" required> Quiero que Xternall me contacte sobre una demo.</label>
+          <button class="x-btn x-btn--primary x-btn--block" type="submit" data-label="Solicitar una demo">Solicitar una demo</button>
+          <p class="b-demo__error" role="alert" hidden></p>
+          <noscript><p class="b-demo__error">Para solicitar tu demostración, escribe a <a href="mailto:ventas@xternall.com">ventas@xternall.com</a>.</p></noscript>
+          <p class="b-demo__foot"><svg class="x-ico"><use href="#i-message"/></svg><span>Una conversación enfocada en las soluciones que elegiste.</span></p>
+        </form>
+        <div class="b-demo__success" role="status" tabindex="-1" hidden>
+          <span class="x-icon"><svg><use href="#i-check-circle"/></svg></span>
+          <strong>Tu solicitud quedó registrada.</strong>
+          <p>Guardamos tus datos y tu interés en una demostración de Xternall.</p>
+          <div class="b-demo__folio" data-folio hidden><small>Tu folio de solicitud</small><b></b><small>Conserva esta referencia para dar seguimiento.</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- BLOQUE: footer (homologado con xternall.com, versión sencilla) -->
+<footer class="b-footer">
+  <div class="b-footer__top">
+    <div class="x-container b-footer__top-inner">
+      <a class="b-footer__logo x-logo" href="#inicio" aria-label="Xternall, inicio"><img src="assets/xternall-logo.svg" alt="Xternall" width="188" height="39"></a>
+      <span class="b-footer__product">Plataforma de gestión de proveedores.<br><a class="x-link" href="mailto:ventas@xternall.com">ventas@xternall.com <svg class="x-ico"><use href="#i-arrow-up-right"/></svg></a></span>
+      <ul class="b-footer__social">
+        <li><a href="https://www.linkedin.com/company/xternall/" target="_blank" rel="noopener" title="Seguir en LinkedIn" aria-label="Seguir en LinkedIn"><svg><use href="#i-linkedin"/></svg></a></li>
+        <li><a href="https://www.facebook.com/xternallmx" target="_blank" rel="noopener" title="Seguir en Facebook" aria-label="Seguir en Facebook"><svg><use href="#i-facebook"/></svg></a></li>
+        <li><a href="https://www.instagram.com/xternall_mx/?hl=es" target="_blank" rel="noopener" title="Seguir en Instagram" aria-label="Seguir en Instagram"><svg><use href="#i-instagram"/></svg></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="b-footer__main">
+    <div class="x-container">
+      <div class="b-footer__bottom">
+        <div class="b-footer__legal">
+          <a href="aviso-de-privacidad/" target="_blank" rel="noopener">AVISO DE PRIVACIDAD</a>
+        </div>
+        <span>© 2026 Xternall.</span>
+      </div>
+      <div class="b-footer__mobile">
+        <div class="b-footer__mcontact">
+          <h2 class="b-footer__title">Contacto</h2>
+          <a href="mailto:ventas@xternall.com"><svg><use href="#i-mail"/></svg>ventas@xternall.com</a>
+          <a href="tel:8185263220"><svg><use href="#i-phone"/></svg>81 8526 3220</a>
+        </div>
+        <details class="b-fold" data-slide="700">
+          <summary>Legales<svg class="b-fold__icon"><use href="#i-chevron-circle"/></svg></summary>
+          <div class="b-fold__body">
+            <a href="aviso-de-privacidad/" target="_blank" rel="noopener">AVISO DE PRIVACIDAD</a>
+            <p class="b-gti"><span>Grupo</span> <span class="b-gti__ti">TI</span> <span>México</span></p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </div>
+  <div class="b-footer__copybar"><span>© 2026 Xternall.</span></div>
+</footer>
+
+<script src="js/blocks.js" defer></script>
+</body>
+</html>

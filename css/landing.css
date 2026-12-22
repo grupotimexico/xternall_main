@@ -1,0 +1,51 @@
+/* ==========================================================================
+   Estilos solo de la página principal de Xternall.
+   Usan únicamente tokens y bloques del UI Kit; no forman parte del kit.
+   ========================================================================== */
+
+/* Hero claro (fondo impacto claro del kit): pregunta grande que cambia + respuesta corta + ecosistema */
+.h-hero { padding: 72px 0 112px; }
+.h-hero .b-hero__grid { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); align-items: center; }
+.h-hero .x-eyebrow { margin-bottom: 18px; }
+.h-hero__ask { margin-bottom: 22px; font-size: clamp(38px, 4vw, 58px); font-weight: 700; line-height: 1.08; }
+.h-hero__title { max-width: 520px; margin-bottom: 30px; font-size: clamp(20px, 1.7vw, 24px); font-weight: 400; line-height: 1.4; text-wrap: balance; }
+.h-hero__proof { margin: 18px 0 0; font-size: var(--x-fs-small); font-weight: 500; color: var(--x-navy); }
+
+/* ¿Por qué elegirnos? (fondo oscuro) y medios */
+.h-why .x-split-head p { color: rgba(255, 255, 255, .85); }
+.h-press { padding-bottom: 0; }
+.h-press__title { margin: 0 0 24px; text-align: center; }
+
+/* Logos */
+.h-logos-wrap { padding: 56px 0 72px; }
+.h-logos-wrap .x-overlap.h-logos { margin-top: 0; max-width: 880px; }
+
+/* Cierre: texto + formulario sobre azul */
+.h-contact__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 460px); gap: 56px; align-items: center; }
+.h-contact__copy .x-h2 { max-width: 560px; margin-bottom: 16px; }
+.h-contact__copy .x-lead { max-width: 520px; margin-bottom: 28px; }
+.h-contact__list { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.h-contact__list li { display: flex; align-items: center; gap: 10px; }
+.h-contact__list .x-ico { width: 20px; height: 20px; color: var(--x-white); }
+.h-contact__list a { color: var(--x-white); font-weight: 700; }
+.h-contact__list a:hover { color: var(--x-blue-200); }
+
+@media (max-width: 980px) {
+  .h-hero { padding: 56px 0 72px; }
+  .h-hero .b-hero__grid { grid-template-columns: minmax(0, 1fr); }
+  .h-hero .b-hero__copy { max-width: 680px; }
+  .h-hero .b-hero__grid { gap: 32px; }
+  .h-contact__grid { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+}
+@media (max-width: 767px) {
+  .h-hero { padding: 32px 0 40px; }
+  .h-hero .x-eyebrow { margin-bottom: 10px; font-size: 12px; }
+  .h-hero__ask { margin-bottom: 12px; font-size: clamp(28px, 8.4vw, 34px); }
+  .h-hero__title { margin-bottom: 0; font-size: 19px; }
+  /* En móvil el ecosistema de soluciones va justo debajo del subtítulo */
+  .h-hero .b-hero__grid { gap: 20px; }
+  .h-hero .b-hero__cta, .h-hero__proof { display: none; }
+  .h-logos-wrap { padding: 32px 0 48px; }
+  .h-logos-wrap .x-overlap.h-logos { padding: 16px 12px 10px; }
+  .b-demo { padding: 24px; }
+}
