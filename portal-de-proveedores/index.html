@@ -1,0 +1,566 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#5f78fc">
+<title>Xternall Portal de Proveedores — Todo el ciclo de tus proveedores, en un solo lugar.</title>
+<meta name="description" content="De la orden de compra al complemento de pago, sin correos sueltos ni archivos perdidos. Solicita una demo.">
+<meta property="og:title" content="Xternall Portal de Proveedores — Todo el ciclo de tus proveedores, en un solo lugar.">
+<meta property="og:description" content="De la orden de compra al complemento de pago, sin correos sueltos ni archivos perdidos. Solicita una demo.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Xternall Portal de Proveedores — Todo el ciclo de tus proveedores, en un solo lugar.">
+<meta name="twitter:description" content="De la orden de compra al complemento de pago, sin correos sueltos ni archivos perdidos. Solicita una demo.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/xternall-ui.css">
+<link rel="stylesheet" href="css/blocks.css">
+<link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+
+<!-- Íconos (estilo lineal, 24px) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-circle" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm.7 5.3 4 4a1 1 0 0 1 0 1.4l-4 4a1 1 0 0 1-1.4-1.4l2.3-2.3H7.5a1 1 0 1 1 0-2h6.1l-2.3-2.3a1 1 0 0 1 1.4-1.4Z"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.94 1.94 0 0 0 3.4 0"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17H3v-5l2-5h14l2 5v5h-2"/><path d="M3 12h18"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/><path d="M9.5 17h5"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-check-circle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-chevron-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7.5 10 4.5 4.5 4.5-4.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M9 14l2 2 4-4"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-dice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8" r="1" fill="currentColor"/><circle cx="16" cy="8" r="1" fill="currentColor"/><circle cx="12" cy="12" r="1" fill="currentColor"/><circle cx="8" cy="16" r="1" fill="currentColor"/><circle cx="16" cy="16" r="1" fill="currentColor"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.87.25-1.46 1.5-1.46h1.55V4.47A20.6 20.6 0 0 0 14.3 4.3c-2.25 0-3.8 1.37-3.8 3.9v2.3H8v3h2.5V21h3Z"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
+    <symbol id="i-file-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></symbol>
+    <symbol id="i-gem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l4 6-10 12L2 9Z"/><path d="M2 9h20M12 21 8 9l2-6M12 21l4-12-2-6"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-layout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.55h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.95c0-1.18-.02-2.7-1.65-2.7-1.65 0-1.9 1.29-1.9 2.62V21h-4V9.75Z"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="currentColor"><path d="M2 6.5A2.5 2.5 0 0 1 4.5 4h15A2.5 2.5 0 0 1 22 6.5v.4l-10 6.1L2 6.9v-.4Z"/><path d="M2 9.2V17.5A2.5 2.5 0 0 0 4.5 20h15a2.5 2.5 0 0 0 2.5-2.5V9.2l-9.5 5.8a1 1 0 0 1-1 0L2 9.2Z"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8Z"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-receipt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v20l3-2 3 2 2-2 2 2 3-2 3 2V2l-3 2-3-2-2 2-2-2-3 2Z"/><path d="M8 8h8M8 12h8M8 16h5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9 4.5 4h15L21 9M3 9v11h18V9M3 9h18M9 20v-6h6v6"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 17V5H2v12h2"/><path d="M14 9h4l4 4v4h-2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M9 17h6"/></symbol>
+    <symbol id="i-user-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m16 11 2 2 4-4"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4M12 17h.01"/></symbol>
+  </defs>
+</svg>
+
+<a class="x-skip" href="#contenido">Ir al contenido</a>
+
+<!-- BLOQUE: header (homologado con el menú de xternall.com) -->
+<header class="x-header" data-header>
+  <div class="x-container x-header__inner">
+    <a class="x-logo x-logo--long" href="#inicio" aria-label="Xternall Portal de Proveedores, inicio">
+      <img src="assets/xternall-logo.svg" alt="Xternall" width="188" height="39">
+      <span class="x-logo__tag x-logo__tag--long">PORTAL DE PROVEEDORES</span>
+    </a>
+    <button class="x-menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal" data-menu-toggle>
+      <svg class="x-menu-btn__open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <svg class="x-menu-btn__close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <nav class="x-nav" id="menu-principal" aria-label="Navegación principal" data-open="false">
+      <ul class="x-nav__list">
+        <li><a href="#solucion">La solución</a></li>
+        <li><a href="#como-funciona">Cómo funciona</a></li>
+        <li><a href="#preguntas">Preguntas frecuentes</a></li>
+        <li class="x-nav__has-sub">
+          <button class="x-nav__sub-toggle" type="button" aria-expanded="false" aria-controls="sub-soluciones">Otras Soluciones<span class="x-nav__chev"><svg><use href="#i-chevron"/></svg></span></button>
+          <ul class="x-nav__sub" id="sub-soluciones">
+            <li><a href="https://pld.xternall.com/">PLD Actividades Vulnerables <svg><use href="#i-arrow-circle"/></svg></a></li>
+            <li><a href="https://repse.xternall.com/">REPSE y Cumplimiento <svg><use href="#i-arrow-circle"/></svg></a></li>
+            <li><a href="https://prevencion.xternall.com/">Prevención Fiscal <svg><use href="#i-arrow-circle"/></svg></a></li>
+            <li><a href="https://licitaciones.xternall.com/">Licitaciones <svg><use href="#i-arrow-circle"/></svg></a></li>
+          </ul>
+        </li>
+        <li class="x-nav__cta"><a class="x-btn x-btn--primary" href="#demo">Agenda una DEMO</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <!-- BLOQUE: hero-form -->
+  <section class="x-hero x-hero--duotone b-hero b-hero--logos b-hero--reveal p-hero-navy" id="inicio" style="background-image: url('assets/bg-particles.svg'), url('assets/hero-bg.jpg')">
+    <div class="x-container b-hero__grid">
+      <div class="b-hero__copy x-on-dark">
+        <p class="x-eyebrow">PARA EQUIPOS DE COMPRAS</p>
+        <h1 class="x-display p-hero-title">Todo el ciclo de tus proveedores,<br><strong>en un solo lugar.</strong></h1>
+        <p class="b-hero__desc">De la orden de compra al complemento de pago, sin correos sueltos ni archivos perdidos.</p>
+        <ul class="x-checklist">
+          <li>Facturas validadas</li>
+          <li>Excepciones señaladas</li>
+          <li>Pagos visibles</li>
+        </ul>
+        <div class="b-hero__cta">
+          <a class="x-btn x-btn--ghost-light" href="#orden">Explora una orden de compra <svg><use href="#i-arrow-down"/></svg></a>
+        </div>
+      </div>
+
+      <!-- BLOQUE: logos (dentro del hero: en móvil queda antes del formulario) -->
+      <div class="b-logos">
+        <span>Empresas que confían en nosotros:</span>
+        <div class="b-logos__viewport">
+          <div class="b-logos__track">
+            <ul class="b-logos__list" aria-label="Logos de clientes">
+              <li><img src="assets/logos/michellin.webp" alt="" width="81" height="44"></li>
+              <li><img src="assets/logos/levis.webp" alt="" width="108" height="44"></li>
+              <li><img src="assets/logos/hym.webp" alt="" width="67" height="44"></li>
+              <li><img src="assets/logos/moctezuma.webp" alt="" width="254" height="44"></li>
+              <li><img src="assets/logos/eleven.webp" alt="" width="46" height="44"></li>
+              <li><img src="assets/logos/cinsa.webp" alt="" width="104" height="44"></li>
+              <li><img src="assets/logos/banbajio.webp" alt="" width="206" height="44"></li>
+              <li><img src="assets/logos/bachoco.webp" alt="" width="146" height="44"></li>
+              <li><img src="assets/logos/autozone.webp" alt="" width="176" height="44"></li>
+              <li><img src="assets/logos/arauco.webp" alt="" width="275" height="44"></li>
+              <li><img src="assets/logos/asoforo.webp" alt="" width="206" height="44"></li>
+              <li><img src="assets/logos/astrum.webp" alt="" width="161" height="44"></li>
+              <li><img src="assets/logos/atos.webp" alt="" width="134" height="44"></li>
+              <li><img src="assets/logos/bafar.webp" alt="" width="67" height="44"></li>
+              <li><img src="assets/logos/baramin.webp" alt="" width="113" height="44"></li>
+              <li><img src="assets/logos/calidra.webp" alt="" width="103" height="44"></li>
+              <li><img src="assets/logos/cie.webp" alt="" width="102" height="44"></li>
+              <li><img src="assets/logos/ciee.webp" alt="" width="90" height="44"></li>
+              <li><img src="assets/logos/citrofut.webp" alt="" width="189" height="44"></li>
+              <li><img src="assets/logos/costa.webp" alt="" width="63" height="44"></li>
+              <li><img src="assets/logos/cpa.webp" alt="" width="44" height="44"></li>
+              <li><img src="assets/logos/daltile.webp" alt="" width="36" height="44"></li>
+              <li><img src="assets/logos/davivir.webp" alt="" width="142" height="44"></li>
+              <li><img src="assets/logos/dollar.webp" alt="" width="92" height="44"></li>
+              <li><img src="assets/logos/ellucian.webp" alt="" width="210" height="44"></li>
+              <li><img src="assets/logos/essilor.webp" alt="" width="44" height="44"></li>
+              <li><img src="assets/logos/fibra.webp" alt="" width="97" height="44"></li>
+              <li><img src="assets/logos/firmenich.webp" alt="" width="165" height="44"></li>
+              <li><img src="assets/logos/gaya.webp" alt="" width="153" height="44"></li>
+              <li><img src="assets/logos/gdi.webp" alt="" width="194" height="44"></li>
+              <li><img src="assets/logos/gicsa.webp" alt="" width="60" height="44"></li>
+              <li><img src="assets/logos/grupomex.webp" alt="" width="232" height="44"></li>
+              <li><img src="assets/logos/henco.webp" alt="" width="183" height="44"></li>
+              <li><img src="assets/logos/ilusion.webp" alt="" width="145" height="44"></li>
+              <li><img src="assets/logos/intuitive.webp" alt="" width="111" height="44"></li>
+              <li><img src="assets/logos/kenw.webp" alt="" width="228" height="44"></li>
+              <li><img src="assets/logos/laloma.webp" alt="" width="136" height="44"></li>
+              <li><img src="assets/logos/le.webp" alt="" width="115" height="44"></li>
+              <li><img src="assets/logos/leadec.webp" alt="" width="174" height="44"></li>
+              <li><img src="assets/logos/linde.webp" alt="" width="88" height="44"></li>
+              <li><img src="assets/logos/liomon.webp" alt="" width="99" height="44"></li>
+              <li><img src="assets/logos/metalsa.webp" alt="" width="165" height="44"></li>
+              <li><img src="assets/logos/mina.webp" alt="" width="88" height="44"></li>
+              <li><img src="assets/logos/moth.webp" alt="" width="194" height="44"></li>
+              <li><img src="assets/logos/ocesa.webp" alt="" width="114" height="44"></li>
+              <li><img src="assets/logos/paccar.webp" alt="" width="210" height="44"></li>
+              <li><img src="assets/logos/panamerica.webp" alt="" width="216" height="44"></li>
+              <li><img src="assets/logos/penacolorado.webp" alt="" width="120" height="44"></li>
+              <li><img src="assets/logos/proeza.webp" alt="" width="140" height="44"></li>
+              <li><img src="assets/logos/quifa.webp" alt="" width="133" height="44"></li>
+              <li><img src="assets/logos/rica.webp" alt="" width="138" height="44"></li>
+              <li><img src="assets/logos/sig.webp" alt="" width="68" height="44"></li>
+              <li><img src="assets/logos/solvai.webp" alt="" width="44" height="44"></li>
+              <li><img src="assets/logos/taylor.webp" alt="" width="77" height="44"></li>
+              <li><img src="assets/logos/technimar.webp" alt="" width="426" height="44"></li>
+              <li><img src="assets/logos/theautin.webp" alt="" width="78" height="44"></li>
+              <li><img src="assets/logos/trane.webp" alt="" width="34" height="44"></li>
+              <li><img src="assets/logos/tubacero.webp" alt="" width="52" height="44"></li>
+              <li><img src="assets/logos/twin.webp" alt="" width="84" height="44"></li>
+              <li><img src="assets/logos/tyasa.webp" alt="" width="183" height="44"></li>
+              <li><img src="assets/logos/westrock.webp" alt="" width="203" height="44"></li>
+            </ul>
+            <ul class="b-logos__list" aria-hidden="true">
+              <li><img src="assets/logos/michellin.webp" alt="" width="81" height="44"></li>
+              <li><img src="assets/logos/levis.webp" alt="" width="108" height="44"></li>
+              <li><img src="assets/logos/hym.webp" alt="" width="67" height="44"></li>
+              <li><img src="assets/logos/moctezuma.webp" alt="" width="254" height="44"></li>
+              <li><img src="assets/logos/eleven.webp" alt="" width="46" height="44"></li>
+              <li><img src="assets/logos/cinsa.webp" alt="" width="104" height="44"></li>
+              <li><img src="assets/logos/banbajio.webp" alt="" width="206" height="44"></li>
+              <li><img src="assets/logos/bachoco.webp" alt="" width="146" height="44"></li>
+              <li><img src="assets/logos/autozone.webp" alt="" width="176" height="44"></li>
+              <li><img src="assets/logos/arauco.webp" alt="" width="275" height="44"></li>
+              <li><img src="assets/logos/asoforo.webp" alt="" width="206" height="44"></li>
+              <li><img src="assets/logos/astrum.webp" alt="" width="161" height="44"></li>
+              <li><img src="assets/logos/atos.webp" alt="" width="134" height="44"></li>
+              <li><img src="assets/logos/bafar.webp" alt="" width="67" height="44"></li>
+              <li><img src="assets/logos/baramin.webp" alt="" width="113" height="44"></li>
+              <li><img src="assets/logos/calidra.webp" alt="" width="103" height="44"></li>
+              <li><img src="assets/logos/cie.webp" alt="" width="102" height="44"></li>
+              <li><img src="assets/logos/ciee.webp" alt="" width="90" height="44"></li>
+              <li><img src="assets/logos/citrofut.webp" alt="" width="189" height="44"></li>
+              <li><img src="assets/logos/costa.webp" alt="" width="63" height="44"></li>
+              <li><img src="assets/logos/cpa.webp" alt="" width="44" height="44"></li>
+              <li><img src="assets/logos/daltile.webp" alt="" width="36" height="44"></li>
+              <li><img src="assets/logos/davivir.webp" alt="" width="142" height="44"></li>
+              <li><img src="assets/logos/dollar.webp" alt="" width="92" height="44"></li>
+              <li><img src="assets/logos/ellucian.webp" alt="" width="210" height="44"></li>
+              <li><img src="assets/logos/essilor.webp" alt="" width="44" height="44"></li>
+              <li><img src="assets/logos/fibra.webp" alt="" width="97" height="44"></li>
+              <li><img src="assets/logos/firmenich.webp" alt="" width="165" height="44"></li>
+              <li><img src="assets/logos/gaya.webp" alt="" width="153" height="44"></li>
+              <li><img src="assets/logos/gdi.webp" alt="" width="194" height="44"></li>
+              <li><img src="assets/logos/gicsa.webp" alt="" width="60" height="44"></li>
+              <li><img src="assets/logos/grupomex.webp" alt="" width="232" height="44"></li>
+              <li><img src="assets/logos/henco.webp" alt="" width="183" height="44"></li>
+              <li><img src="assets/logos/ilusion.webp" alt="" width="145" height="44"></li>
+              <li><img src="assets/logos/intuitive.webp" alt="" width="111" height="44"></li>
+              <li><img src="assets/logos/kenw.webp" alt="" width="228" height="44"></li>
+              <li><img src="assets/logos/laloma.webp" alt="" width="136" height="44"></li>
+              <li><img src="assets/logos/le.webp" alt="" width="115" height="44"></li>
+              <li><img src="assets/logos/leadec.webp" alt="" width="174" height="44"></li>
+              <li><img src="assets/logos/linde.webp" alt="" width="88" height="44"></li>
+              <li><img src="assets/logos/liomon.webp" alt="" width="99" height="44"></li>
+              <li><img src="assets/logos/metalsa.webp" alt="" width="165" height="44"></li>
+              <li><img src="assets/logos/mina.webp" alt="" width="88" height="44"></li>
+              <li><img src="assets/logos/moth.webp" alt="" width="194" height="44"></li>
+              <li><img src="assets/logos/ocesa.webp" alt="" width="114" height="44"></li>
+              <li><img src="assets/logos/paccar.webp" alt="" width="210" height="44"></li>
+              <li><img src="assets/logos/panamerica.webp" alt="" width="216" height="44"></li>
+              <li><img src="assets/logos/penacolorado.webp" alt="" width="120" height="44"></li>
+              <li><img src="assets/logos/proeza.webp" alt="" width="140" height="44"></li>
+              <li><img src="assets/logos/quifa.webp" alt="" width="133" height="44"></li>
+              <li><img src="assets/logos/rica.webp" alt="" width="138" height="44"></li>
+              <li><img src="assets/logos/sig.webp" alt="" width="68" height="44"></li>
+              <li><img src="assets/logos/solvai.webp" alt="" width="44" height="44"></li>
+              <li><img src="assets/logos/taylor.webp" alt="" width="77" height="44"></li>
+              <li><img src="assets/logos/technimar.webp" alt="" width="426" height="44"></li>
+              <li><img src="assets/logos/theautin.webp" alt="" width="78" height="44"></li>
+              <li><img src="assets/logos/trane.webp" alt="" width="34" height="44"></li>
+              <li><img src="assets/logos/tubacero.webp" alt="" width="52" height="44"></li>
+              <li><img src="assets/logos/twin.webp" alt="" width="84" height="44"></li>
+              <li><img src="assets/logos/tyasa.webp" alt="" width="183" height="44"></li>
+              <li><img src="assets/logos/westrock.webp" alt="" width="203" height="44"></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="b-demo" id="demo">
+        <p class="x-eyebrow">TU PORTAL DE PROVEEDORES EMPIEZA AQUÍ</p>
+        <h2 class="x-h4">Conoce cómo funciona.</h2>
+        <p class="b-demo__intro">Recorre una orden de compra de principio a fin y descubre cómo validar cada factura antes de enviarla a pago.</p>
+        <!-- Envío a Sofía (CRM + aviso por correo): la configuración está en js/blocks.js → "CONFIGURACIÓN" -->
+        <form class="b-demo__form" data-demo-form novalidate
+              data-busy="Registrando solicitud…"
+              data-error="No se pudo registrar. Intenta nuevamente."
+              data-error-network="No pudimos conectar. Intenta nuevamente.">
+          <div class="x-field"><label class="x-label" for="demo-name">Nombre</label><input class="x-input" id="demo-name" name="name" placeholder="Tu nombre y apellido" autocomplete="name" minlength="2" maxlength="100" required></div>
+          <div class="x-field"><label class="x-label" for="demo-email">Correo corporativo</label><input class="x-input" id="demo-email" name="email" type="email" placeholder="nombre@empresa.com" autocomplete="email" maxlength="150" required></div>
+          <div class="x-field"><label class="x-label" for="demo-company">Empresa</label><input class="x-input" id="demo-company" name="company" placeholder="Nombre de tu empresa" autocomplete="organization" minlength="2" maxlength="150" required></div>
+          <div class="x-field"><label class="x-label" for="demo-suppliers">¿Cuántos proveedores administras?</label>
+            <select class="x-select" id="demo-suppliers" name="suppliers" required>
+              <option value="" disabled selected>Selecciona una opción</option>
+              <option value="1–50">1–50 proveedores</option>
+              <option value="51–200">51–200 proveedores</option>
+              <option value="201–500">201–500 proveedores</option>
+              <option value="501–1,000">501–1,000 proveedores</option>
+              <option value="Más de 1,000">Más de 1,000 proveedores</option>
+            </select>
+          </div>
+          <div class="b-demo__honeypot" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <label class="x-check"><input type="checkbox" name="consent" id="demo-consent" required> Quiero que Xternall me contacte sobre una demo.</label>
+          <button class="x-btn x-btn--primary x-btn--block" type="submit" data-label="Solicitar una demo">Solicitar una demo</button>
+          <p class="b-demo__error" role="alert" hidden></p>
+          <noscript><p class="b-demo__error">Para solicitar tu demostración, escribe a <a href="mailto:ventas@xternall.com">ventas@xternall.com</a>.</p></noscript>
+          <p class="b-demo__foot"><svg class="x-ico"><use href="#i-message"/></svg><span>Una conversación enfocada en tu proceso de compras.</span></p>
+        </form>
+        <div class="b-demo__success" role="status" tabindex="-1" hidden>
+          <span class="x-icon"><svg><use href="#i-check-circle"/></svg></span>
+          <strong>Tu solicitud quedó registrada.</strong>
+          <p>Guardamos tus datos y tu interés en una demostración de Xternall Portal de Proveedores.</p>
+          <div class="b-demo__folio" data-folio hidden><small>Tu folio de solicitud</small><b></b><small>Conserva esta referencia para dar seguimiento.</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOQUE: cycle (ciclo animado, como el login del producto) + steps (preguntas clave) -->
+  <section class="x-section" id="solucion">
+    <div class="x-container">
+      <div class="b-cycle p-cycle" data-cycle>
+        <p class="x-eyebrow">DEL PEDIDO AL PAGO</p>
+        <ol class="b-cycle__steps" aria-label="Ciclo de la orden de compra">
+          <li class="b-cycle__step"><span class="b-cycle__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h3l2.4 10h9.2l2.4-7H7"/><circle cx="9" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg></span><strong>Orden de compra</strong><small>Llega en línea desde tu ERP</small></li>
+          <li class="b-cycle__step"><span class="b-cycle__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8 12 3l9 5v9l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v9"/></svg></span><strong>Recepción</strong><small>Entrada de mercancía validada</small></li>
+          <li class="b-cycle__step"><span class="b-cycle__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h9l5 5v15H5z"/><path d="M14 2v5h5M8 12h8M8 16h5"/></svg></span><strong>Factura CFDI</strong><small>XML validado contra el SAT</small></li>
+          <li class="b-cycle__step"><span class="b-cycle__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12l6 6L21 6"/></svg></span><strong>Pago y complemento</strong><small>Ciclo cerrado y trazable</small></li>
+        </ol>
+      </div>
+      <div class="x-split-head">
+        <div>
+          <p class="x-eyebrow">CLARIDAD EN CADA FACTURA</p>
+          <h2 class="x-h2">Las facturas llegan.<br><span class="x-h-accent">Las dudas también.</span></h2>
+        </div>
+        <p>Entre papeleo, validaciones manuales y llamadas de proveedores, cada factura pide tiempo antes de llegar a pago.</p>
+      </div>
+      <div class="b-steps p-steps">
+        <article class="x-card x-card--hover b-step">
+          <div class="b-step__top"><span class="x-icon"><svg><use href="#i-file-check"/></svg></span><span class="b-step__num">01</span></div>
+          <h3 class="x-title-card">“¿La factura coincide con lo que pedimos y recibimos?”</h3>
+          <p>Compara la orden de compra, el recibo y la factura: artículos y montos. Lo que no coincide queda señalado para corregirse.</p>
+        </article>
+        <article class="x-card x-card--hover b-step">
+          <div class="b-step__top"><span class="x-icon"><svg><use href="#i-shield"/></svg></span><span class="b-step__num">02</span></div>
+          <h3 class="x-title-card">“¿Está en regla ante el SAT?”</h3>
+          <p>Valida cada factura con el SAT antes de enviarla a cuentas por pagar.</p>
+        </article>
+        <article class="x-card x-card--hover b-step">
+          <div class="b-step__top"><span class="x-icon"><svg><use href="#i-card"/></svg></span><span class="b-step__num">03</span></div>
+          <h3 class="x-title-card">“¿Ya está mi pago?”</h3>
+          <p>Tus proveedores consultan en el portal los pagos que decidas publicar. Menos llamadas para tu equipo de cuentas por pagar.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOQUE: app-snap con pestañas (orden de compra ilustrativa) -->
+  <section class="x-section x-section--soft x-section--curved" id="orden">
+    <div class="x-container">
+      <div class="x-section-head">
+        <p class="x-eyebrow">EXPLORA UNA ORDEN DE COMPRA</p>
+        <h2 class="x-h2">Así de claro puede ser<br><span class="x-h-accent">cada orden de compra.</span></h2>
+        <p class="x-lead">Revisa en una misma vista lo que se pidió, lo que se recibió, lo que se facturó y lo que ya se pagó.</p>
+      </div>
+      <div class="b-snap p-snap-wide">
+        <div class="b-snap__head"><span><b>Orden de compra:</b> OC-0187</span><span><b>Proveedor:</b> Mila Distribuidora SA de CV</span></div>
+        <div class="b-snap__tabs" data-switch role="group" aria-label="Vistas de la orden de compra">
+          <button type="button" data-switch-to="v-linea" aria-pressed="true">Línea de tiempo</button>
+          <button type="button" data-switch-to="v-validacion" aria-pressed="false">Validación</button>
+          <button type="button" data-switch-to="v-pagos" aria-pressed="false">Pagos</button>
+        </div>
+        <div id="v-linea">
+          <ol class="b-snap__steps" aria-label="Etapas de la orden de compra">
+            <li class="b-snap__step b-snap__step--done"><span class="b-snap__dot"><svg><use href="#i-check"/></svg></span><strong>Orden</strong></li>
+            <li class="b-snap__step b-snap__step--done"><span class="b-snap__dot"><svg><use href="#i-check"/></svg></span><strong>Recibo</strong></li>
+            <li class="b-snap__step b-snap__step--done"><span class="b-snap__dot"><svg><use href="#i-check"/></svg></span><strong>Factura</strong></li>
+            <li class="b-snap__step b-snap__step--current" aria-current="step"><span class="b-snap__dot">4</span><strong>Pago</strong></li>
+            <li class="b-snap__step"><span class="b-snap__dot">5</span><strong>Complemento</strong></li>
+          </ol>
+        </div>
+        <div id="v-validacion" hidden>
+          <table>
+            <thead><tr><th>Documento</th><th>Cantidad</th></tr></thead>
+            <tbody>
+              <tr><td>Orden</td><td>10 puertas</td></tr>
+              <tr><td>Recibo</td><td>10 puertas</td></tr>
+              <tr><td>Factura</td><td>10 puertas</td></tr>
+            </tbody>
+          </table>
+          <div class="b-snap__result">
+            <span class="b-snap__result-icon"><svg><use href="#i-check"/></svg></span>
+            <strong>Coincide</strong>
+          </div>
+          <table>
+            <tbody>
+              <tr><td>Validación fiscal</td><td><span class="b-snap__pill b-snap__pill--ok">Vigente</span></td></tr>
+              <tr><td>Estado</td><td><span class="b-snap__pill">Enviada a cuentas por pagar</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div id="v-pagos" hidden>
+          <table>
+            <tbody>
+              <tr><td>Pago programado</td><td class="b-snap__n b-snap__n--blue">9 de enero</td></tr>
+              <tr><td>Factura relacionada</td><td>10 puertas</td></tr>
+              <tr><td>Complemento de pago</td><td><span class="b-snap__pill b-snap__pill--pending">Pendiente</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="b-snap__foot">Vista ilustrativa · Datos de ejemplo</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOQUE: steps--4 (cómo funciona) -->
+  <section class="x-section" id="como-funciona">
+    <div class="x-container">
+      <div class="x-split-head">
+        <div>
+          <p class="x-eyebrow">DE LA ORDEN DE COMPRA AL COMPLEMENTO DE PAGO</p>
+          <h2 class="x-h2">Un mismo flujo.<br><span class="x-h-accent">Cada documento en su lugar.</span></h2>
+        </div>
+        <p>Tú, tu almacén y tus proveedores trabajan sobre la misma orden de compra.</p>
+      </div>
+      <div class="b-steps b-steps--4">
+        <article class="b-step b-step--flat"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-clipboard"/></svg></span><span class="b-step__num">01</span><svg class="b-step__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></div><h3 class="x-title-card">Ordena</h3><p>La orden llega desde tu ERP o se genera en el portal, y tu proveedor recibe el aviso.</p></article>
+        <article class="b-step b-step--flat"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-truck"/></svg></span><span class="b-step__num">02</span><svg class="b-step__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></div><h3 class="x-title-card">Recibe</h3><p>Tu almacén registra la entrega, o tu proveedor envía un pre-recibo para que tu equipo lo apruebe.</p></article>
+        <article class="b-step b-step--flat"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-file-check"/></svg></span><span class="b-step__num">03</span><svg class="b-step__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></div><h3 class="x-title-card">Valida</h3><p>Tu proveedor carga su factura en XML y PDF. El portal la compara con la orden y el recibo, la valida ante el SAT y, si todo coincide, la registra en tu ERP.</p></article>
+        <article class="b-step b-step--flat"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-check-circle"/></svg></span><span class="b-step__num">04</span></div><h3 class="x-title-card">Cierra</h3><p>Tu proveedor consulta su pago y sube el complemento para cerrar el ciclo.</p></article>
+      </div>
+      <p class="p-limit"><svg class="x-ico"><use href="#i-info"/></svg>Las condiciones de pago siguen siendo las de tu ERP.</p>
+      <p class="p-center-cta"><a class="x-btn x-btn--outline" href="#demo">Veamos cómo aplicarlo en tu empresa <svg><use href="#i-arrow-up-right"/></svg></a></p>
+    </div>
+  </section>
+
+  <!-- BLOQUE: steps (funcionalidades) -->
+  <section class="x-section x-section--grid x-section--curved">
+    <div class="x-container">
+      <div class="x-section-head">
+        <h2 class="x-h2">Lo que necesitas<br><span class="x-h-accent">para pagar con respaldo.</span></h2>
+      </div>
+      <div class="b-steps">
+        <article class="x-card x-card--hover b-step"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-layout"/></svg></span></div><h3 class="x-title-card">Three-way match</h3><p>Compara la orden de compra, el recibo y la factura antes de enviarla a pago.</p></article>
+        <article class="x-card x-card--hover b-step"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-shield"/></svg></span></div><h3 class="x-title-card">Validación fiscal</h3><p>Valida con el SAT las facturas y los complementos de pago.</p></article>
+        <article class="x-card x-card--hover b-step"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-alert"/></svg></span></div><h3 class="x-title-card">Módulo de excepciones</h3><p>Reúne las facturas que no cumplen las reglas de negocio acordadas con tu empresa.</p></article>
+        <article class="x-card x-card--hover b-step"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-bell"/></svg></span></div><h3 class="x-title-card">Notificaciones</h3><p>Avisa por correo en cada etapa; tú decides cuáles se envían.</p></article>
+        <article class="x-card x-card--hover b-step"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-arrow-up-right"/></svg></span></div><h3 class="x-title-card">Registro en tu ERP</h3><p>Envía a tu ERP las facturas validadas y sus folios fiscales.</p></article>
+        <article class="x-card x-card--hover b-step"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-receipt"/></svg></span></div><h3 class="x-title-card">Órdenes parciales</h3><p>Recibe varias entregas y facturas sobre una misma orden de compra.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOQUE: folder + actions-dark (expediente de cada orden + valor) -->
+  <section class="x-section x-section--dark x-section--curved" id="expediente">
+    <div class="x-container b-evidence-split x-on-dark">
+      <div class="b-folder">
+        <span class="b-folder__tab">EXPEDIENTE DE CADA ORDEN</span>
+        <div class="b-folder__card">
+          <div class="b-folder__head">
+            <span class="x-icon"><svg><use href="#i-folder"/></svg></span>
+            <div><h3>Cuando pidan evidencia,<br>tenla localizada.</h3></div>
+          </div>
+          <p class="p-folder-lead">Cada orden de compra reúne sus recibos, facturas, notas de crédito, materialidad, pagos y complementos.</p>
+          <div class="b-file"><span class="b-file__type"><svg class="x-ico"><use href="#i-file"/></svg><small>01</small></span><div><strong>Recibos</strong></div><span class="x-badge">Registrado</span></div>
+          <div class="b-file"><span class="b-file__type"><svg class="x-ico"><use href="#i-file"/></svg><small>02</small></span><div><strong>Facturas</strong></div><span class="x-badge x-badge--success">Validada</span></div>
+          <div class="b-file"><span class="b-file__type"><svg class="x-ico"><use href="#i-file"/></svg><small>03</small></span><div><strong>Materialidad</strong></div><span class="x-badge">Cargada por el proveedor</span></div>
+          <div class="b-file"><span class="b-file__type"><svg class="x-ico"><use href="#i-file"/></svg><small>04</small></span><div><strong>Pagos y complementos</strong></div><span class="x-badge x-badge--success">Documentado</span></div>
+          <p class="p-folder-limit">Cargar un archivo no lo convierte en evidencia validada: la revisión sigue siendo de tu equipo.</p>
+          <p class="b-folder__foot"><svg class="x-ico"><use href="#i-check-circle"/></svg>Vista ilustrativa · Información reunida por orden de compra</p>
+        </div>
+      </div>
+      <div>
+        <p class="x-eyebrow">EL VALOR DE CONECTAR LA INFORMACIÓN</p>
+        <h2 class="x-h2">La orden, la factura<br><span class="x-h-accent">y el pago, conectados.</span></h2>
+        <p>Xternall conecta a tus proveedores con tu proceso de compras para que la información llegue completa y a tiempo.</p>
+        <div class="b-actions">
+          <div class="b-action"><span class="x-icon"><svg><use href="#i-clock"/></svg></span><div><h3>Agilidad para avanzar</h3><p>Deja atrás el papeleo y las validaciones manuales.</p></div><svg class="x-ico"><use href="#i-check"/></svg></div>
+          <div class="b-action"><span class="x-icon"><svg><use href="#i-search"/></svg></span><div><h3>Criterio para decidir</h3><p>Envía a pago solo lo que coincide con la orden y el recibo.</p></div><svg class="x-ico"><use href="#i-check"/></svg></div>
+          <div class="b-action"><span class="x-icon"><svg><use href="#i-shield"/></svg></span><div><h3>Respaldo para explicar</h3><p>Conserva la materialidad y el complemento de cada pago.</p></div><svg class="x-ico"><use href="#i-check"/></svg></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOQUE: steps (características clave, de la página anterior) -->
+  <section class="x-section" id="caracteristicas">
+    <div class="x-container">
+      <div class="x-section-head">
+        <p class="x-eyebrow">CARACTERÍSTICAS CLAVE</p>
+        <h2 class="x-h2">Integración total de la operación<br><span class="x-h-accent">de tu cadena de suministro.</span></h2>
+        <p class="x-lead">Acceso en tiempo real 24/7. Simplifica tu gestión con una plataforma integrada y disponible en todo momento.</p>
+      </div>
+      <div class="b-steps b-steps--4">
+        <article class="x-card b-step"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-layout"/></svg></span></div><h3 class="x-title-card">Fácil integración</h3><p>Funciona solo o integrado a SAP, Oracle, NetSuite o Microsoft Dynamics por APIs, web services o carga de archivos.</p></article>
+        <article class="x-card b-step"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-lock"/></svg></span></div><h3 class="x-title-card">Altos niveles de seguridad</h3><p>Cumplimos con los controles establecidos por la norma ISO-27001.</p></article>
+        <article class="x-card b-step"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-users"/></svg></span></div><h3 class="x-title-card">Plataforma cloud</h3><p>Fácil acceso para tus proveedores y tus usuarios internos.</p></article>
+        <article class="x-card b-step"><div class="b-step__top"><span class="x-icon"><svg><use href="#i-clock"/></svg></span></div><h3 class="x-title-card">Actualización</h3><p>Actualización permanente de la plataforma por cambios legislativos, tecnológicos y de seguridad.</p></article>
+      </div>
+      <p class="p-limit"><svg class="x-ico"><use href="#i-message"/></svg>Capacitación y mesa de ayuda: capacitamos a tus proveedores y resolvemos sus consultas.</p>
+    </div>
+  </section>
+
+  <!-- BLOQUE: faq -->
+  <section class="x-section x-section--soft x-section--curved" id="preguntas">
+    <div class="x-container b-faq">
+      <div class="b-faq__intro">
+        <p class="x-eyebrow">RESOLVAMOS LO ESENCIAL</p>
+        <h2 class="x-h2">Resolvamos<br><span class="x-h-accent">tus dudas.</span></h2>
+        <p>En la demo revisamos el proceso de compras de tu empresa.</p>
+        <a class="x-btn x-btn--outline" href="#demo">Hablemos de tu operación <svg><use href="#i-arrow-up-right"/></svg></a>
+      </div>
+      <div class="x-faq">
+        <details><summary>¿Para quién es Portal de Proveedores?</summary><div class="x-faq__body">Para equipos de compras que trabajan con órdenes de compra y quieren validar las facturas de sus proveedores antes de pagarlas. Funciona con o sin ERP.</div></details>
+        <details><summary>¿Se integra con mi ERP?</summary><div class="x-faq__body">Sí. Se conecta con SAP, Oracle, Microsoft Dynamics, NetSuite y otros sistemas por APIs, web services o carga de archivos. Si no tienes ERP, puedes generar tus órdenes en el portal.</div></details>
+        <details><summary>¿Está integrado con el SAT?</summary><div class="x-faq__body">Sí. Las facturas y los complementos de pago se validan con el SAT.</div></details>
+        <details><summary>¿Mis proveedores pueden subir pruebas de entrega?</summary><div class="x-faq__body">Sí. Tu proveedor carga las evidencias de entrega de materiales o servicios en cada recibo. Quedan en el expediente de la orden.</div></details>
+        <details><summary>¿Se pueden validar órdenes parciales?</summary><div class="x-faq__body">Sí. Una orden puede tener varias entregas y facturas. Las reglas se definen durante la implementación.</div></details>
+        <details><summary>¿Cambia mis condiciones de pago?</summary><div class="x-faq__body">No. El portal respeta las condiciones de tu ERP y muestra a tus proveedores la información de pago que decidas publicar. La decisión sigue en tus manos.</div></details>
+        <details><summary>¿Cuánto tarda la implementación?</summary><div class="x-faq__body">En general, 3 meses. Nuestro equipo de consultores te acompaña en el proceso.</div></details>
+        <details><summary>¿Cuánto cuesta?</summary><div class="x-faq__body">Se contrata por suscripción y el monto depende del número de proveedores que acceden a la plataforma. En la demo revisamos tu caso.</div></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOQUE: closing -->
+  <section class="x-section--blue x-section--curved b-closing">
+    <div class="x-container x-on-dark">
+      <span class="x-icon"><svg><use href="#i-calendar"/></svg></span>
+      <p class="x-eyebrow">HABLEMOS DE TU PROCESO DE COMPRAS</p>
+      <h2 class="x-h2">¿Sabes qué facturas están listas<br>para pago hoy?</h2>
+      <p class="x-lead">Veamos cómo conectar órdenes, recibos y facturas con tus proveedores.</p>
+      <a class="x-btn x-btn--white" href="#demo">Quiero ver una demo <svg><use href="#i-arrow-up-right"/></svg></a>
+      <p class="b-closing__note">Una conversación sobre tu proceso de compras.</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- BLOQUE: footer (homologado con xternall.com, versión sencilla) -->
+<footer class="b-footer">
+  <div class="b-footer__top">
+    <div class="x-container b-footer__top-inner">
+      <a class="b-footer__logo x-logo x-logo--long" href="#inicio" aria-label="Xternall Portal de Proveedores, inicio"><img src="assets/xternall-logo.svg" alt="Xternall" width="188" height="39"><span class="x-logo__tag x-logo__tag--long">PORTAL DE PROVEEDORES</span></a>
+      <span class="b-footer__product">Facturas validadas. Pagos a la vista.<br><a class="x-link" href="mailto:ventas@xternall.com">ventas@xternall.com <svg class="x-ico"><use href="#i-arrow-up-right"/></svg></a></span>
+      <ul class="b-footer__social">
+        <li><a href="https://www.linkedin.com/company/xternall/" target="_blank" rel="noopener" title="Seguir en LinkedIn" aria-label="Seguir en LinkedIn"><svg><use href="#i-linkedin"/></svg></a></li>
+        <li><a href="https://www.facebook.com/xternallmx" target="_blank" rel="noopener" title="Seguir en Facebook" aria-label="Seguir en Facebook"><svg><use href="#i-facebook"/></svg></a></li>
+        <li><a href="https://www.instagram.com/xternall_mx/?hl=es" target="_blank" rel="noopener" title="Seguir en Instagram" aria-label="Seguir en Instagram"><svg><use href="#i-instagram"/></svg></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="b-footer__main">
+    <div class="x-container">
+      <div class="b-footer__bottom">
+        <div class="b-footer__legal">
+          <a href="../aviso-de-privacidad/" target="_blank" rel="noopener">AVISO DE PRIVACIDAD</a>
+        </div>
+        <span>© 2026 Xternall.</span>
+        <a class="b-footer__tagline" href="../" target="_blank" rel="noopener">Conoce Xternall ↗</a>
+      </div>
+
+      <!-- Versión móvil (≤767px): contacto + colapsables, como en xternall.com -->
+      <div class="b-footer__mobile">
+        <div class="b-footer__mcontact">
+          <h2 class="b-footer__title">Contacto</h2>
+          <a href="mailto:ventas@xternall.com"><svg><use href="#i-mail"/></svg>ventas@xternall.com</a>
+          <a href="tel:8185263220"><svg><use href="#i-phone"/></svg>81 8526 3220</a>
+        </div>
+        <details class="b-fold" data-slide="700">
+          <summary>Legales<svg class="b-fold__icon"><use href="#i-chevron-circle"/></svg></summary>
+          <div class="b-fold__body">
+            <a href="../aviso-de-privacidad/" target="_blank" rel="noopener">AVISO DE PRIVACIDAD</a>
+            <p class="b-gti"><span>Grupo</span> <span class="b-gti__ti">TI</span> <span>México</span></p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </div>
+  <div class="b-footer__copybar"><span>© 2026 Xternall.</span><span><a href="../" target="_blank" rel="noopener">Conoce Xternall ↗</a></span></div>
+</footer>
+
+<script src="js/blocks.js" defer></script>
+</body>
+</html>
