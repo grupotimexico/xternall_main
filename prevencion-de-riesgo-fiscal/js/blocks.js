@@ -319,18 +319,15 @@
   // Igual que la landing de REPSE publicada (repse.xternall.com).
   // La página NO habla con el CRM ni guarda llaves: manda la solicitud al backend
   // de Sofía, que con las llaves de su secret registra el contacto en el CRM
-  // (/ords/crm/api/contactos) y manda el aviso por correo con la plantilla
-  // (correos/aviso-nuevo-lead.html, a formulario@xternall.com).
+  // (/ords/crm/api/contactos) y manda el aviso por correo con la plantilla del sitio
+  // (LandingLeads/Templates/xternall_prevencion_fiscal-aviso.html, en Sofía).
   // Destinatarios, llave del CRM y modo de pruebas se configuran allá, en
-  // LandingLeads:Sites:<sitio> (docs/LANDING-LEADS.md de portal-ia-backend-service).
-  // PENDIENTE: dar de alta el sitio de esta landing en Sofía y pegar aquí su URL,
-  //   con el mismo formato que REPSE:
-  //   https://sofia-service.gtim.mx/api/public/landing-leads/<sitio>
-  //   (QA: https://sofia-qa-service.gtim.mx/api/public/landing-leads/<sitio>)
-  // Sin endpoint: en local se simula (se muestra en consola); publicada, muestra error y no envía.
+  // LandingLeads:Sites:xternall_prevencion_fiscal (docs/LANDING-LEADS.md de portal-ia-backend-service).
+  // En local se simula (se muestra en consola) salvo que haya endpointLocal.
   const SOFIA = {
-    endpoint: '',                                 // ← URL de producción del sitio en Sofía
-    endpointLocal: ''                             // opcional: la URL de QA, para probar desde local
+    // Producción. Para probar contra QA: 'https://sofia-qa-service.gtim.mx/api/public/landing-leads/xternall_prevencion_fiscal'
+    endpoint: 'https://sofia-service.gtim.mx/api/public/landing-leads/xternall_prevencion_fiscal',
+    endpointLocal: ''                             // p. ej. la URL de QA de arriba, para probar desde local
   };
   // ===========================================================================
 
@@ -345,9 +342,9 @@
 
   // Lo que recibe Sofía (POST /api/public/landing-leads/{sitio}). Con esto arma el
   // registro del CRM. Para esta landing: servicio = "Xternall Prevención Fiscal",
-  // canal_contacto = "landing page - Xternall Prevención Fiscal",
-  // fuente = "xternall-prevencion-fiscal / <utm_source>", campana = utm_campaign,
-  // mensaje_inicial = "Solicitud de demo de Xternall Prevención Fiscal. Proveedores: <rango>."
+  // canal_contacto = "LANDING PREVENCION FISCAL" (fijo), fuente = utm_source en
+  // mayúsculas (sin utm: "DIRECTO"), campana = utm_campaign,
+  // mensaje_inicial = "Solicitud de demo · Proveedores: <rango> · Aceptó ser contactado sobre una demo".
   const toSofia = data => ({
     name: (data.name || '').trim(),
     email: (data.email || '').trim(),

@@ -319,18 +319,15 @@
   // Igual que la landing de REPSE publicada (repse.xternall.com).
   // La página NO habla con el CRM ni guarda llaves: manda la solicitud al backend
   // de Sofía, que con las llaves de su secret registra el contacto en el CRM
-  // (/ords/crm/api/contactos) y manda el aviso por correo con la plantilla
-  // (correos/aviso-nuevo-lead.html, a formulario@xternall.com).
+  // (/ords/crm/api/contactos) y manda el aviso por correo con la plantilla del sitio
+  // (LandingLeads/Templates/xternall_main-aviso.html, en Sofía).
   // Destinatarios, llave del CRM y modo de pruebas se configuran allá, en
-  // LandingLeads:Sites:<sitio> (docs/LANDING-LEADS.md de portal-ia-backend-service).
-  // PENDIENTE: dar de alta el sitio de esta landing en Sofía y pegar aquí su URL,
-  //   con el mismo formato que REPSE:
-  //   https://sofia-service.gtim.mx/api/public/landing-leads/<sitio>
-  //   (QA: https://sofia-qa-service.gtim.mx/api/public/landing-leads/<sitio>)
-  // Sin endpoint: en local se simula (se muestra en consola); publicada, muestra error y no envía.
+  // LandingLeads:Sites:xternall_main (docs/LANDING-LEADS.md de portal-ia-backend-service).
+  // En local se simula (se muestra en consola) salvo que haya endpointLocal.
   const SOFIA = {
-    endpoint: '',                                 // ← URL de producción del sitio en Sofía
-    endpointLocal: ''                             // opcional: la URL de QA, para probar desde local
+    // Producción. Para probar contra QA: 'https://sofia-qa-service.gtim.mx/api/public/landing-leads/xternall_main'
+    endpoint: 'https://sofia-service.gtim.mx/api/public/landing-leads/xternall_main',
+    endpointLocal: ''                             // p. ej. la URL de QA de arriba, para probar desde local
   };
   // ===========================================================================
 
@@ -347,15 +344,15 @@
   // registro del CRM. Para la página principal: servicio = las soluciones elegidas (una o varias)
   // (PLD Actividades Vulnerables, REPSE y Cumplimiento, Prevención Fiscal,
   // Portal de Proveedores, Licitaciones u Onboarding),
-  // canal_contacto = "página principal - xternall.com",
-  // fuente = "xternall-pagina-principal / <utm_source>", campana = utm_campaign,
-  // mensaje_inicial = "Solicitud de demo desde la página principal de Xternall. Soluciones de interés: <soluciones>."
+  // canal_contacto = "PAGINA PRINCIPAL" (fijo), fuente = utm_source en mayúsculas
+  // (sin utm: "DIRECTO"), campana = utm_campaign, mensaje_inicial =
+  // "Solicitud de demo · Soluciones de interés: <soluciones> · Aceptó ser contactado sobre una demo".
   const toSofia = data => ({
     name: (data.name || '').trim(),
     email: (data.email || '').trim(),
     company: (data.company || '').trim(),
-    solution: (data.solutions || []).join(', ') || null,  // soluciones elegidas, separadas por coma
-    solutions: data.solutions || [],
+    // Sofía recibe el dato propio de cada landing en "suppliers"; aquí, las soluciones elegidas
+    suppliers: (data.solutions || []).join(', ') || null,
     consent: data.consent === 'on',
     website: data.website || '',                  // honeypot
     utmSource: recorta(utm.get('utm_source'), 200),
