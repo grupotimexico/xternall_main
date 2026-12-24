@@ -340,6 +340,7 @@
 
     form.addEventListener('submit', async e => {
       e.preventDefault();
+      if (submit.getAttribute('aria-busy') === 'true') return; // ya se está enviando (p. ej. Enter dos veces)
       errorBox.hidden = true;
       if (!form.reportValidity()) return;
       if (form.website.value) return; // honeypot: bots
