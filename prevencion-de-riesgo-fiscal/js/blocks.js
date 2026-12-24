@@ -319,8 +319,8 @@
   // Igual que la landing de REPSE publicada (repse.xternall.com).
   // La página NO habla con el CRM ni guarda llaves: manda la solicitud al backend
   // de Sofía, que con las llaves de su secret registra el contacto en el CRM
-  // (/ords/crm/api/contactos) y manda el aviso por correo con la plantilla del sitio
-  // (LandingLeads/Templates/xternall_prevencion_fiscal-aviso.html, en Sofía).
+  // (/ords/crm/api/contactos) y manda el aviso por correo con la plantilla común
+  // (LandingLeads/Templates/landing-aviso.html, en Sofía).
   // Destinatarios, llave del CRM y modo de pruebas se configuran allá, en
   // LandingLeads:Sites:xternall_prevencion_fiscal (docs/LANDING-LEADS.md de portal-ia-backend-service).
   // En local se simula (se muestra en consola) salvo que haya endpointLocal.

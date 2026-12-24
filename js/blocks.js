@@ -319,8 +319,8 @@
   // Igual que la landing de REPSE publicada (repse.xternall.com).
   // La página NO habla con el CRM ni guarda llaves: manda la solicitud al backend
   // de Sofía, que con las llaves de su secret registra el contacto en el CRM
-  // (/ords/crm/api/contactos) y manda el aviso por correo con la plantilla del sitio
-  // (LandingLeads/Templates/xternall_main-aviso.html, en Sofía).
+  // (/ords/crm/api/contactos) y manda el aviso por correo con la plantilla común
+  // (LandingLeads/Templates/landing-aviso.html, en Sofía).
   // Destinatarios, llave del CRM y modo de pruebas se configuran allá, en
   // LandingLeads:Sites:xternall_main (docs/LANDING-LEADS.md de portal-ia-backend-service).
   // En local se simula (se muestra en consola) salvo que haya endpointLocal.
@@ -341,18 +341,15 @@
   })();
 
   // Lo que recibe Sofía (POST /api/public/landing-leads/{sitio}). Con esto arma el
-  // registro del CRM. Para la página principal: servicio = las soluciones elegidas (una o varias)
-  // (PLD Actividades Vulnerables, REPSE y Cumplimiento, Prevención Fiscal,
-  // Portal de Proveedores, Licitaciones u Onboarding),
+  // registro del CRM. Para la página principal: servicio = "Xternall" (fijo),
   // canal_contacto = "PAGINA PRINCIPAL" (fijo), fuente = utm_source en mayúsculas
-  // (sin utm: "DIRECTO"), campana = utm_campaign, mensaje_inicial =
+  // (sin utm: "DIRECTO"), campana = utm_campaign (sin él: "Sin campaña") y mensaje_inicial =
   // "Solicitud de demo · Soluciones de interés: <soluciones> · Aceptó ser contactado sobre una demo".
   const toSofia = data => ({
     name: (data.name || '').trim(),
     email: (data.email || '').trim(),
     company: (data.company || '').trim(),
-    // Sofía recibe el dato propio de cada landing en "suppliers"; aquí, las soluciones elegidas
-    suppliers: (data.solutions || []).join(', ') || null,
+    modules: data.solutions || [],                // soluciones elegidas (una o varias)
     consent: data.consent === 'on',
     website: data.website || '',                  // honeypot
     utmSource: recorta(utm.get('utm_source'), 200),
